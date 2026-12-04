@@ -15,7 +15,7 @@ on:
     - cron: '37 21 * * 2,3,5,6,0' # Ergebnisse am Abend
   workflow_dispatch:
   push:
-    branches: [v2]
+    branches: [main]
     paths: ['kicktipp/**', 'tools/**', '.github/workflows/update.yml']
 
 permissions:
