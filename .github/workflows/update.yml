@@ -6,6 +6,7 @@ name: Tipps aktualisieren
 on:
   schedule:
     - cron: '17 5 * * *'          # jeden Morgen
+    - cron: '27 10-19 * * 5,6,0'  # Fr–So stündlich
     - cron: '47 16 * * 5'         # Freitag vor dem Abendspiel
     - cron: '47 11 * * 6,0'       # Sa/So vormittags
     - cron: '47 13 * * 6,0'       # Sa/So vor 15:30

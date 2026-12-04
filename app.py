@@ -169,6 +169,36 @@ def state(m, now, live):
     return 'open', None, None, None
 
 
+@st.cache_data(ttl=120, show_spinner=False)
+def fresh_odds():
+    """Newest odds straight from football-data (nothing is written to disk)."""
+    import io
+    from kicktipp.sources import FD_FIXTURES, UA, _odds_rows
+    r = requests.get(FD_FIXTURES, timeout=(5, 30), headers=UA)
+    r.raise_for_status()
+    frame = pd.read_csv(io.BytesIO(r.content), encoding='utf-8-sig', on_bad_lines='skip')
+    return _odds_rows(frame, pd.Timestamp.now(tz='UTC').isoformat())
+
+
+def recompute(ms, now):
+    """Recompute open games from the newest odds. Returns {(home, away): forecast}."""
+    from kicktipp.model import market_matrix
+    from kicktipp.update import forecast
+    rows = {(r['home'], r['away']): r for r in fresh_odds()}
+    out = {}
+    for m in ms:
+        k = kick(m)
+        r = rows.get((m['home'], m['away']))
+        if r is None or k is None or k <= now:
+            continue
+        try:
+            p, _ = market_matrix(r)
+        except (ValueError, KeyError):
+            continue
+        out[(m['home'], m['away'])] = forecast(m['home'], m['away'], type('M', (), {'matrix': lambda self, h, a: p})(), r)
+    return out
+
+
 def why(f, home, away):
     """Short 'warum dieser Tipp' list from the stored forecast."""
     if f.get('p_home') is None:
@@ -260,6 +290,27 @@ def page_tips(mds, md, status, now, live):
     # running games first, then by kickoff
     order = {'live': 0, 'open': 1, 'done': 2}
     ms.sort(key=lambda m: (order[state(m, now, live)[0]], m.get('kickoff') or ''))
+    if st.button('Jetzt neu rechnen', use_container_width=True):
+        with st.spinner('Hole die neuesten Quoten …'):
+            try:
+                tips = recompute(ms, now)
+                old = {(m['home'], m['away']): m['forecast'].get('tip') for m in ms}
+                changed = [f'{name(h)}–{name(a)} jetzt {f["tip"]}' for (h, a), f in tips.items() if f['tip'] != old.get((h, a))]
+                st.session_state['fresh'] = {'md': md, 'tips': tips, 'at': pd.Timestamp.now(tz=BERLIN), 'changed': changed}
+                st.rerun(scope='fragment')
+            except Exception:  # noqa: BLE001
+                st.warning('Quoten gerade nicht erreichbar. Die gespeicherten Tipps gelten weiter.')
+    fresh = st.session_state.get('fresh') or {}
+    if fresh.get('md') == md:
+        shown = []
+        for m in ms:
+            f = fresh['tips'].get((m['home'], m['away']))
+            shown.append(dict(m, forecast=f) if f and state(m, now, live)[0] == 'open' else m)
+        ms = shown
+    if fresh.get('md') == md:
+        t = fresh['at']
+        msg = 'Geändert: ' + ', '.join(fresh['changed']) + '.' if fresh['changed'] else 'Keine Änderung, die Tipps bleiben.'
+        st.caption(f'Neu gerechnet um {t:%H:%M}. {msg}')
     st.html(''.join(card(m, now, live) for m in ms))
     upd = max((m['forecast'].get('updated_at') or '' for m in ms), default='')
     run = status.get('run_at')
