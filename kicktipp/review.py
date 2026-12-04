@@ -25,9 +25,9 @@ def pre_text(f, home, away):
         s = f'{name(fav)} leicht vorn ({pct(pf)}).'
     else:
         s = f'Offenes Spiel: {pct(f["p_home"])} / {pct(f["p_draw"])} / {pct(f["p_away"])}.'
-    if tot >= 3.3:
+    if tot >= 3.5:
         s += ' Viele Tore erwartet.'
-    elif tot <= 2.3:
+    elif tot <= 2.5:
         s += ' Wenig Tore erwartet.'
     return s
 
