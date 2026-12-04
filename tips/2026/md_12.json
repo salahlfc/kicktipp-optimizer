@@ -1,0 +1,457 @@
+{
+ "season": 2026,
+ "matchday": 12,
+ "matches": [
+  {
+   "home": "bayern",
+   "away": "paderborn",
+   "id": 83255,
+   "kickoff": "2026-12-04T19:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 1.15,
+     "d": 8.94,
+     "a": 12.66,
+     "over": 1.17,
+     "under": 4.77,
+     "ah_line": -2.5
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "3:1",
+    "ep": 1.186,
+    "dist": [
+     0.1707,
+     0.6337,
+     0.1152,
+     0.0804
+    ],
+    "alternatives": [
+     {
+      "tip": "3:0",
+      "ep": 1.178
+     },
+     {
+      "tip": "2:0",
+      "ep": 1.175
+     },
+     {
+      "tip": "4:1",
+      "ep": 1.145
+     }
+    ],
+    "p_home": 0.8293,
+    "p_draw": 0.1055,
+    "p_away": 0.0652,
+    "p_exact": 0.0804,
+    "xg_home": 3.39,
+    "xg_away": 0.95,
+    "model_tip": "3:1",
+    "text": "Bayern klarer Favorit (83 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "augsburg",
+   "away": "koln",
+   "id": 83260,
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 2.0,
+     "d": 3.9,
+     "a": 3.21,
+     "over": 1.42,
+     "under": 2.74,
+     "ah_line": -0.5
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "2:1",
+    "ep": 0.854,
+    "dist": [
+     0.5292,
+     0.2693,
+     0.1104,
+     0.0911
+    ],
+    "alternatives": [
+     {
+      "tip": "1:0",
+      "ep": 0.784
+     },
+     {
+      "tip": "3:2",
+      "ep": 0.758
+     },
+     {
+      "tip": "2:0",
+      "ep": 0.739
+     }
+    ],
+    "p_home": 0.4708,
+    "p_draw": 0.2388,
+    "p_away": 0.2904,
+    "p_exact": 0.0911,
+    "xg_home": 1.91,
+    "xg_away": 1.48,
+    "model_tip": "2:1",
+    "text": "Augsburg leicht vorn (47 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "freiburg",
+   "away": "hoffenheim",
+   "id": 83258,
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 1.82,
+     "d": 3.93,
+     "a": 3.78,
+     "over": 1.5,
+     "under": 2.51,
+     "ah_line": -0.5
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "2:1",
+    "ep": 0.923,
+    "dist": [
+     0.4834,
+     0.3024,
+     0.1182,
+     0.096
+    ],
+    "alternatives": [
+     {
+      "tip": "1:0",
+      "ep": 0.868
+     },
+     {
+      "tip": "2:0",
+      "ep": 0.824
+     },
+     {
+      "tip": "3:2",
+      "ep": 0.811
+     }
+    ],
+    "p_home": 0.5166,
+    "p_draw": 0.237,
+    "p_away": 0.2464,
+    "p_exact": 0.096,
+    "xg_home": 1.94,
+    "xg_away": 1.29,
+    "model_tip": "2:1",
+    "text": "Freiburg leicht vorn (52 %).",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "leipzig",
+   "away": "mainz",
+   "id": 83256,
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 1.51,
+     "d": 4.77,
+     "a": 5.08,
+     "over": 1.3,
+     "under": 3.37,
+     "ah_line": -1.25
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "2:1",
+    "ep": 1.012,
+    "dist": [
+     0.3796,
+     0.4128,
+     0.1157,
+     0.0919
+    ],
+    "alternatives": [
+     {
+      "tip": "3:1",
+      "ep": 0.953
+     },
+     {
+      "tip": "2:0",
+      "ep": 0.945
+     },
+     {
+      "tip": "1:0",
+      "ep": 0.932
+     }
+    ],
+    "p_home": 0.6204,
+    "p_draw": 0.196,
+    "p_away": 0.1836,
+    "p_exact": 0.0919,
+    "xg_home": 2.45,
+    "xg_away": 1.3,
+    "model_tip": "2:1",
+    "text": "Leipzig klarer Favorit (62 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "leverkusen",
+   "away": "gladbach",
+   "id": 83257,
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 1.29,
+     "d": 6.13,
+     "a": 7.95,
+     "over": 1.29,
+     "under": 3.45,
+     "ah_line": -1.75
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "2:0",
+    "ep": 1.115,
+    "dist": [
+     0.2608,
+     0.5358,
+     0.1171,
+     0.0863
+    ],
+    "alternatives": [
+     {
+      "tip": "2:1",
+      "ep": 1.114
+     },
+     {
+      "tip": "3:1",
+      "ep": 1.106
+     },
+     {
+      "tip": "3:0",
+      "ep": 1.056
+     }
+    ],
+    "p_home": 0.7392,
+    "p_draw": 0.1533,
+    "p_away": 0.1075,
+    "p_exact": 0.0863,
+    "xg_home": 2.79,
+    "xg_away": 1.02,
+    "model_tip": "2:1",
+    "text": "Leverkusen klarer Favorit (74 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "union",
+   "away": "hsv",
+   "id": 83261,
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 2.42,
+     "d": 3.37,
+     "a": 2.79,
+     "over": 1.79,
+     "under": 1.96,
+     "ah_line": 0.0
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "1:1",
+    "ep": 0.819,
+    "dist": [
+     0.7223,
+     0.0,
+     0.1458,
+     0.1319
+    ],
+    "alternatives": [
+     {
+      "tip": "2:1",
+      "ep": 0.756
+     },
+     {
+      "tip": "1:0",
+      "ep": 0.74
+     },
+     {
+      "tip": "0:0",
+      "ep": 0.705
+     }
+    ],
+    "p_home": 0.386,
+    "p_draw": 0.2777,
+    "p_away": 0.3363,
+    "p_exact": 0.1319,
+    "xg_home": 1.44,
+    "xg_away": 1.33,
+    "model_tip": "1:1",
+    "text": "Offenes Spiel: 39 % / 28 % / 34 %.",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "frankfurt",
+   "away": "bremen",
+   "id": 83259,
+   "kickoff": "2026-12-05T17:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 2.04,
+     "d": 3.87,
+     "a": 3.12,
+     "over": 1.41,
+     "under": 2.8,
+     "ah_line": -0.5
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "2:1",
+    "ep": 0.84,
+    "dist": [
+     0.5382,
+     0.2635,
+     0.1083,
+     0.09
+    ],
+    "alternatives": [
+     {
+      "tip": "1:0",
+      "ep": 0.766
+     },
+     {
+      "tip": "3:2",
+      "ep": 0.747
+     },
+     {
+      "tip": "2:0",
+      "ep": 0.723
+     }
+    ],
+    "p_home": 0.4618,
+    "p_draw": 0.2401,
+    "p_away": 0.2982,
+    "p_exact": 0.09,
+    "xg_home": 1.91,
+    "xg_away": 1.51,
+    "model_tip": "2:1",
+    "text": "Frankfurt leicht vorn (46 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "schalke",
+   "away": "dortmund",
+   "id": 83262,
+   "kickoff": "2026-12-06T14:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 4.8,
+     "d": 4.19,
+     "a": 1.61,
+     "over": 1.54,
+     "under": 2.37,
+     "ah_line": 1.0
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "1:2",
+    "ep": 1.008,
+    "dist": [
+     0.4166,
+     0.3571,
+     0.1272,
+     0.0991
+    ],
+    "alternatives": [
+     {
+      "tip": "0:1",
+      "ep": 0.975
+     },
+     {
+      "tip": "0:2",
+      "ep": 0.942
+     },
+     {
+      "tip": "1:3",
+      "ep": 0.897
+     }
+    ],
+    "p_home": 0.1937,
+    "p_draw": 0.223,
+    "p_away": 0.5834,
+    "p_exact": 0.0991,
+    "xg_home": 1.1,
+    "xg_away": 2.03,
+    "model_tip": "0:1",
+    "text": "Dortmund leicht vorn (58 %).",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "elversberg",
+   "away": "stuttgart",
+   "id": 83263,
+   "kickoff": "2026-12-06T16:30:00+00:00",
+   "forecast": {
+    "source": "Quoten",
+    "odds": {
+     "h": 3.5,
+     "d": 4.2,
+     "a": 1.84,
+     "over": 1.35,
+     "under": 3.09,
+     "ah_line": 0.5
+    },
+    "odds_fetched": "2026-12-04T17:51:24.727747+00:00",
+    "tip": "1:2",
+    "ep": 0.896,
+    "dist": [
+     0.4891,
+     0.3066,
+     0.1136,
+     0.0906
+    ],
+    "alternatives": [
+     {
+      "tip": "0:1",
+      "ep": 0.819
+     },
+     {
+      "tip": "2:3",
+      "ep": 0.81
+     },
+     {
+      "tip": "1:3",
+      "ep": 0.793
+     }
+    ],
+    "p_home": 0.2669,
+    "p_draw": 0.2222,
+    "p_away": 0.5109,
+    "p_exact": 0.0906,
+    "xg_home": 1.49,
+    "xg_away": 2.1,
+    "model_tip": "1:2",
+    "text": "Stuttgart leicht vorn (51 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-04T17:51:24.727747+00:00"
+   },
+   "frozen": false
+  }
+ ],
+ "summary": null
+}

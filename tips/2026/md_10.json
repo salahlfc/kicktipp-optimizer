@@ -1,0 +1,151 @@
+{
+ "season": 2026,
+ "matchday": 10,
+ "legacy": true,
+ "note": "Nur 7 Tipps aus dem Chat erhalten, ohne Wahrscheinlichkeiten.",
+ "matches": [
+  {
+   "home": "bayern",
+   "away": "koln",
+   "forecast": {
+    "source": "Chat",
+    "tip": "3:0"
+   },
+   "id": 83237,
+   "kickoff": "2026-11-20T19:30:00+00:00",
+   "frozen": true,
+   "result": [
+    1,
+    1
+   ],
+   "points": 0
+  },
+  {
+   "home": "elversberg",
+   "away": "freiburg",
+   "forecast": {
+    "source": "Chat",
+    "tip": "2:1"
+   },
+   "id": 83245,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true,
+   "result": [
+    0,
+    1
+   ],
+   "points": 0
+  },
+  {
+   "home": "frankfurt",
+   "away": "hoffenheim",
+   "forecast": {
+    "source": "Chat",
+    "tip": "2:1"
+   },
+   "id": 83239,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true,
+   "result": [
+    1,
+    0
+   ],
+   "points": 2
+  },
+  {
+   "home": "gladbach",
+   "away": "dortmund",
+   "forecast": {
+    "source": "Chat",
+    "tip": "1:2"
+   },
+   "id": 83242,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true,
+   "result": [
+    0,
+    1
+   ],
+   "points": 2
+  },
+  {
+   "home": "leverkusen",
+   "away": "paderborn",
+   "forecast": {
+    "source": "Chat",
+    "tip": "2:1"
+   },
+   "id": 83238,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true,
+   "result": [
+    4,
+    0
+   ],
+   "points": 1
+  },
+  {
+   "home": "union",
+   "away": "leipzig",
+   "forecast": {
+    "source": "Chat",
+    "tip": "1:2"
+   },
+   "id": 83241,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true,
+   "result": [
+    1,
+    5
+   ],
+   "points": 1
+  },
+  {
+   "home": "schalke",
+   "away": "stuttgart",
+   "id": 83244,
+   "kickoff": "2026-11-21T17:30:00+00:00",
+   "frozen": false,
+   "result": [
+    0,
+    0
+   ]
+  },
+  {
+   "home": "augsburg",
+   "away": "mainz",
+   "forecast": {
+    "source": "Chat",
+    "tip": "1:1"
+   },
+   "id": 83240,
+   "kickoff": "2026-11-22T14:30:00+00:00",
+   "frozen": true,
+   "result": [
+    3,
+    1
+   ],
+   "points": 0
+  },
+  {
+   "home": "bremen",
+   "away": "hsv",
+   "id": 83243,
+   "kickoff": "2026-11-22T16:30:00+00:00",
+   "frozen": false,
+   "result": [
+    4,
+    0
+   ]
+  }
+ ],
+ "summary": {
+  "evaluated": 7,
+  "points": 6,
+  "expected": null,
+  "tendencies": 4,
+  "exact": 0,
+  "verdict": "Schwach",
+  "lesson": "Vier von sieben Siegern richtig, kein exaktes Ergebnis. Für diese Tipps gibt es keine gespeicherten Wahrscheinlichkeiten, daher kein fairer Vergleich mit der Erwartung."
+ }
+}

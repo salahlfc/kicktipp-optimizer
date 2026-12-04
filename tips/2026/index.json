@@ -1,0 +1,296 @@
+{
+ "season": 2026,
+ "matchdays": [
+  {
+   "md": 1,
+   "first_kickoff": "2026-08-28T18:30:00+00:00",
+   "last_kickoff": "2026-08-30T15:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 2,
+   "first_kickoff": "2026-09-04T18:30:00+00:00",
+   "last_kickoff": "2026-09-06T15:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 3,
+   "first_kickoff": "2026-09-11T18:30:00+00:00",
+   "last_kickoff": "2026-09-13T15:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 4,
+   "first_kickoff": "2026-09-18T18:30:00+00:00",
+   "last_kickoff": "2026-09-20T17:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 5,
+   "first_kickoff": "2026-10-09T18:30:00+00:00",
+   "last_kickoff": "2026-10-11T15:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 6,
+   "first_kickoff": "2026-10-16T18:30:00+00:00",
+   "last_kickoff": "2026-10-18T15:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 7,
+   "first_kickoff": "2026-10-23T18:30:00+00:00",
+   "last_kickoff": "2026-10-25T16:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 8,
+   "first_kickoff": "2026-10-30T19:30:00+00:00",
+   "last_kickoff": "2026-11-01T16:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 9,
+   "first_kickoff": "2026-11-06T19:30:00+00:00",
+   "last_kickoff": "2026-11-08T18:30:00+00:00",
+   "tips": 9,
+   "finished": 9,
+   "summary": {
+    "evaluated": 9,
+    "points": 20,
+    "expected": 8.68,
+    "sd": 3.74,
+    "z": 3.02,
+    "tendencies": 8,
+    "exact": 3,
+    "verdict": "Über Erwartung",
+    "lesson": "Starker Spieltag. Gute Tage sind aber genauso Zufall wie schlechte: Das Modell bleibt, wie es ist."
+   }
+  },
+  {
+   "md": 10,
+   "first_kickoff": "2026-11-20T19:30:00+00:00",
+   "last_kickoff": "2026-11-22T16:30:00+00:00",
+   "tips": 7,
+   "finished": 9,
+   "summary": {
+    "evaluated": 7,
+    "points": 6,
+    "expected": null,
+    "tendencies": 4,
+    "exact": 0,
+    "verdict": "Schwach",
+    "lesson": "Vier von sieben Siegern richtig, kein exaktes Ergebnis. Für diese Tipps gibt es keine gespeicherten Wahrscheinlichkeiten, daher kein fairer Vergleich mit der Erwartung."
+   }
+  },
+  {
+   "md": 11,
+   "first_kickoff": "2026-11-27T19:30:00+00:00",
+   "last_kickoff": "2026-11-29T18:30:00+00:00",
+   "tips": 0,
+   "finished": 9,
+   "summary": null
+  },
+  {
+   "md": 12,
+   "first_kickoff": "2026-12-04T19:30:00+00:00",
+   "last_kickoff": "2026-12-06T16:30:00+00:00",
+   "tips": 9,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 13,
+   "first_kickoff": "2026-12-11T19:30:00+00:00",
+   "last_kickoff": "2026-12-13T18:30:00+00:00",
+   "tips": 9,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 14,
+   "first_kickoff": "2026-12-18T19:30:00+00:00",
+   "last_kickoff": "2026-12-20T18:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 15,
+   "first_kickoff": "2027-01-08T19:30:00+00:00",
+   "last_kickoff": "2027-01-10T16:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 16,
+   "first_kickoff": "2027-01-12T17:30:00+00:00",
+   "last_kickoff": "2027-01-13T19:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 17,
+   "first_kickoff": "2027-01-15T19:30:00+00:00",
+   "last_kickoff": "2027-01-17T16:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 18,
+   "first_kickoff": "2027-01-22T19:30:00+00:00",
+   "last_kickoff": "2027-01-24T18:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 19,
+   "first_kickoff": "2027-01-30T14:30:00+00:00",
+   "last_kickoff": "2027-01-30T14:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 20,
+   "first_kickoff": "2027-02-06T14:30:00+00:00",
+   "last_kickoff": "2027-02-06T14:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 21,
+   "first_kickoff": "2027-02-13T14:30:00+00:00",
+   "last_kickoff": "2027-02-13T14:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 22,
+   "first_kickoff": "2027-02-20T14:30:00+00:00",
+   "last_kickoff": "2027-02-20T14:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 23,
+   "first_kickoff": "2027-02-27T14:30:00+00:00",
+   "last_kickoff": "2027-02-27T14:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 24,
+   "first_kickoff": "2027-03-02T19:30:00+00:00",
+   "last_kickoff": "2027-03-02T19:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 25,
+   "first_kickoff": "2027-03-06T14:30:00+00:00",
+   "last_kickoff": "2027-03-06T14:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 26,
+   "first_kickoff": "2027-03-13T14:30:00+00:00",
+   "last_kickoff": "2027-03-13T14:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 27,
+   "first_kickoff": "2027-03-20T14:30:00+00:00",
+   "last_kickoff": "2027-03-20T14:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 28,
+   "first_kickoff": "2027-04-03T13:30:00+00:00",
+   "last_kickoff": "2027-04-03T13:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 29,
+   "first_kickoff": "2027-04-10T13:30:00+00:00",
+   "last_kickoff": "2027-04-10T13:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 30,
+   "first_kickoff": "2027-04-17T13:30:00+00:00",
+   "last_kickoff": "2027-04-17T13:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 31,
+   "first_kickoff": "2027-04-24T13:30:00+00:00",
+   "last_kickoff": "2027-04-24T13:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 32,
+   "first_kickoff": "2027-05-08T13:30:00+00:00",
+   "last_kickoff": "2027-05-08T13:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 33,
+   "first_kickoff": "2027-05-15T13:30:00+00:00",
+   "last_kickoff": "2027-05-15T13:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  },
+  {
+   "md": 34,
+   "first_kickoff": "2027-05-22T13:30:00+00:00",
+   "last_kickoff": "2027-05-22T13:30:00+00:00",
+   "tips": 0,
+   "finished": 0,
+   "summary": null
+  }
+ ],
+ "season_lesson": "Noch zu wenige Spieltage für ein Urteil über das Modell."
+}
