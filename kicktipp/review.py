@@ -94,25 +94,52 @@ def matchday_summary(matches):
     z = (pts - ep) / sd
     tend = sum(1 for m in done if m['points'] >= 1)
     exact = sum(1 for m in done if m['points'] == 4)
-    upsets = [m for m in done if m['points'] == 0 and 'Überraschung' in (m.get('review') or '')]
-    draws = [m for m in done if m['points'] == 0 and (m.get('review') or '').startswith('Remis')]
     if z >= 1:
-        verdict, lesson = 'Über Erwartung', 'Starker Spieltag. Gute Tage sind aber genauso Zufall wie schlechte: Das Modell bleibt, wie es ist.'
+        verdict = 'Über Erwartung'
     elif z > -1:
-        verdict, lesson = 'Im Rahmen', 'Normale Schwankung. Kein Grund, am Modell etwas zu ändern.'
+        verdict = 'Im Rahmen'
     else:
         verdict = 'Unter Erwartung' if z > -2 else 'Deutlich unter Erwartung'
-        why = []
-        if upsets:
-            why.append(f'{len(upsets)} Überraschung{"en" if len(upsets) > 1 else ""}')
-        if draws:
-            why.append(f'{len(draws)} unerwartete{"s" if len(draws) == 1 else ""} Remis')
-        cause = ' und '.join(why) if why else 'viele knappe Fehltipps'
-        lesson = (f'Hauptgrund: {cause}. Solche Spiele kann niemand sicher vorhersagen. '
-                  'Geändert wird erst, wenn die Saison insgesamt klar unter Erwartung liegt (siehe Saison).')
+    lesson = _lesson(done, z)
     complete = n == len([m for m in matches if m.get('forecast')])
     return {'evaluated': n, 'points': pts, 'expected': round(ep, 2), 'sd': round(sd, 2), 'z': round(z, 2),
             'tendencies': tend, 'exact': exact, 'verdict': verdict if complete else 'Läuft noch', 'lesson': lesson if complete else None}
+
+
+def _lesson(done, z):
+    """Two short sentences: what stood out, and what the model takes from it."""
+    seen = []
+    res = [m for m in done if m.get('result') and m['forecast'].get('p_home') is not None]
+    if res:
+        goals = sum(m['result'][0] + m['result'][1] for m in res)
+        xg = sum(m['forecast']['xg_home'] + m['forecast']['xg_away'] for m in res)
+        draws = sum(1 for m in res if m['result'][0] == m['result'][1])
+        xdraws = sum(m['forecast']['p_draw'] for m in res)
+        fav_fail = [m for m in res if max(m['forecast']['p_home'], m['forecast']['p_away']) >= .55
+                    and not ((m['result'][0] > m['result'][1]) if m['forecast']['p_home'] > m['forecast']['p_away']
+                             else (m['result'][1] > m['result'][0]))]
+        if goals >= xg + 4:
+            seen.append(f'deutlich mehr Tore als erwartet ({goals} statt {xg:.0f})')
+        elif goals <= xg - 4:
+            seen.append(f'deutlich weniger Tore als erwartet ({goals} statt {xg:.0f})')
+        if draws >= xdraws + 2:
+            seen.append(f'{draws} Remis, erwartet waren etwa {xdraws:.0f}')
+        if len(fav_fail) >= 2:
+            seen.append(f'{len(fav_fail)} Favoriten haben nicht gewonnen')
+        elif len(fav_fail) == 1:
+            seen.append('ein Favorit hat nicht gewonnen')
+    exact = sum(1 for m in done if m['points'] == 4)
+    if exact >= 2:
+        seen.append(f'{exact} Volltreffer')
+    head = ('Auffällig: ' + ', '.join(seen) + '.') if seen else 'Nichts Auffälliges, die Ergebnisse lagen im üblichen Rahmen.'
+    if z >= 1:
+        learn = 'Gelernt: nichts überdrehen. Ein guter Spieltag ist zum Teil Glück, das Verfahren bleibt.'
+    elif z > -1:
+        learn = 'Gelernt: Das Verfahren funktioniert wie geplant, keine Änderung nötig.'
+    else:
+        learn = ('Gelernt: Ein Spieltag ist zu wenig für Regeln. Neue Infos wie Form und Verletzungen stecken ab '
+                 'nächster Woche automatisch in den Quoten. Geändert wird erst, wenn die Saison klar unter Erwartung liegt.')
+    return head + ' ' + learn
 
 
 def season_lesson(rows):

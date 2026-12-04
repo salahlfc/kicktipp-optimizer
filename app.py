@@ -1,5 +1,6 @@
 """KickTipp · Häuser Buli Cup – reads the tips that the GitHub Action stores in tips/ and adds live scores."""
 from __future__ import annotations
+import base64
 import html
 import json
 from pathlib import Path
@@ -10,19 +11,20 @@ import pandas as pd
 import requests
 import streamlit as st
 
-from kicktipp.review import match_review, matchday_summary
+from kicktipp.review import match_review, matchday_summary, pct
 from kicktipp.teams import LOGOS, name, canonical
 
 ROOT = Path(__file__).resolve().parent
 BERLIN = ZoneInfo('Europe/Berlin')
 DAYS = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
 
-st.set_page_config(page_title='KickTipp', page_icon='⚽', layout='centered', initial_sidebar_state='collapsed')
+ICON = ROOT / 'assets' / 'icon_180.png'
+st.set_page_config(page_title='KickTipp', page_icon=str(ICON) if ICON.exists() else '⚽', layout='centered', initial_sidebar_state='collapsed')
 
 CSS = """
 <style>
 #MainMenu {visibility: visible;} footer {visibility: hidden;}
-.block-container {padding-top: 1.2rem; padding-bottom: 3rem; max-width: 640px;}
+.block-container {padding-top: 3.6rem; padding-bottom: 3rem; max-width: 640px;}
 .kt-head {display:flex; justify-content:space-between; align-items:baseline; margin: .2rem 0 .1rem;}
 .kt-title {font-size: 1.55rem; font-weight: 800; letter-spacing: -.02em;}
 .kt-sub {opacity: .6; font-size: .85rem;}
@@ -55,6 +57,17 @@ CSS = """
 .kt-lesson {font-size:.88rem; opacity:.8;}
 .kt-muted {opacity:.6; font-size:.8rem;}
 div[data-testid="stTabs"] button p {font-size: .95rem; font-weight: 600;}
+.kt-why {margin-top:.45rem; font-size:.84rem;}
+.kt-why summary {cursor:pointer; opacity:.7; list-style:none; font-weight:600;}
+.kt-why summary::-webkit-details-marker {display:none;}
+.kt-why summary::after {content:' ▾'; opacity:.6;}
+.kt-why[open] summary::after {content:' ▴';}
+.kt-why ul {margin:.35rem 0 0 1rem; padding:0; opacity:.85; font-size:.84rem; line-height:1.4;}
+.kt-why li {margin:.15rem 0; font-size:.84rem;}
+.kt-brand {display:flex; align-items:center; gap:.5rem; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; opacity:.7; margin:-.3rem 0 .2rem;}
+.kt-brand img {width:22px; height:22px; border-radius:6px;}
+.kt-last {border:1px solid rgba(128,128,128,.28); border-radius:12px; padding:.55rem .75rem; margin:.4rem 0 .6rem; font-size:.86rem;}
+.kt-last b {font-size:.95rem;}
 </style>
 """
 
@@ -156,6 +169,34 @@ def state(m, now, live):
     return 'open', None, None, None
 
 
+def why(f, home, away):
+    """Short 'warum dieser Tipp' list from the stored forecast."""
+    if f.get('p_home') is None:
+        src = f.get('source') or 'unbekannt'
+        return f'<li>Tipp aus {html.escape(src)}, ohne gespeicherte Wahrscheinlichkeiten.</li>'
+    h, a = name(home), name(away)
+    tip = f['tip']; x, y = map(int, tip.split(':'))
+    items = [f'Erwartete Tore: {h} {num(f["xg_home"])} – {num(f["xg_away"])} {a}.']
+    ph, pd_, pa = f['p_home'], f['p_draw'], f['p_away']
+    if x == y:
+        items.append(f'Remis, weil keiner klar vorn ist ({pct(ph)} / {pct(pd_)} / {pct(pa)}) '
+                     f'und {tip} das wahrscheinlichste Remis ist.')
+    else:
+        w, pw = (h, ph) if x > y else (a, pa)
+        items.append(f'{w} gewinnt mit {pct(pw)}. Bei 4/2/1 bringt schon der richtige Sieger Punkte, '
+                     f'{tip} holt im Schnitt die meisten.')
+    if f.get('dist'):
+        p0, p1, p2, p4 = f['dist']
+        items.append(f'Chance auf Punkte: {pct(1 - p0)} · 2+ Punkte: {pct(p2 + p4)} · exakt: {pct(p4)}.')
+    alts = [al for al in (f.get('alternatives') or []) if al['tip'] != tip][:2]
+    if alts:
+        close = ', '.join(f'{al["tip"]} ({num(al["ep"], 2)})' for al in alts)
+        items.append(f'Knapp dahinter: {close} gegen {num(f["ep"], 2)} für {tip}.')
+    if f.get('source') and f['source'] != 'Quoten':
+        items.append(f'Noch keine Quoten: Tipp aus dem eigenen Modell ({html.escape(f["source"])}).')
+    return ''.join(f'<li>{i}</li>' for i in items)
+
+
 def card(m, now, live):
     f = m.get('forecast') or {}
     phase, score, p, review = state(m, now, live)
@@ -184,7 +225,8 @@ def card(m, now, live):
     src = f' · {src}' if src and src != 'Quoten' else ''
     return (f'<div class="kt-card"><div class="kt-top"><span>{when(kick(m))}{src}</span><span>{top_right}</span></div>'
             f'<div class="kt-row"><div class="kt-teams">{team_line(m["home"])}{team_line(m["away"])}</div>'
-            f'<div class="kt-tip"><b>{html.escape(tip)}</b><span>Tipp</span></div>{right}</div>{bar}</div>')
+            f'<div class="kt-tip"><b>{html.escape(tip)}</b><span>Tipp</span></div>{right}</div>{bar}'
+            f'<details class="kt-why"><summary>Warum dieser Tipp?</summary><ul>{why(f, m["home"], m["away"])}</ul></details></div>')
 
 
 def pick_matchdays(mds, now):
@@ -240,7 +282,7 @@ def page_review(mds, md, now, live):
     merged = []
     for m in ms:
         phase, sc, p, rv = state(m, now, live)
-        merged.append(dict(m, points=p if phase == 'done' else None, review=rv or m.get('review')))
+        merged.append(dict(m, points=p if phase == 'done' else None, review=rv or m.get('review'), result=sc if phase == 'done' else None))
     s = doc.get('summary') if doc.get('legacy') else matchday_summary(merged)
     if s:
         exp = '–' if s.get('expected') is None else num(s['expected'])
@@ -253,6 +295,26 @@ def page_review(mds, md, now, live):
     if doc.get('note'):
         st.caption(doc['note'])
     st.html(''.join(card(m, now, live) for m in ms))
+
+
+def md_summary(doc, now, live):
+    ms = [m for m in doc['matches'] if m.get('forecast')]
+    merged = []
+    for m in ms:
+        phase, sc, p, rv = state(m, now, live)
+        merged.append(dict(m, points=p if phase == 'done' else None, review=rv or m.get('review'),
+                           result=sc if phase == 'done' else None))
+    return doc.get('summary') if doc.get('legacy') else matchday_summary(merged)
+
+
+def last_teaser(mds, md, now, live):
+    s = md_summary(mds[md], now, live)
+    if not s:
+        return
+    exp = '' if s.get('expected') is None else f' (erwartet {num(s["expected"])})'
+    lesson = f'<div style="opacity:.75;margin-top:.25rem">{html.escape(s["lesson"])}</div>' if s.get('lesson') else ''
+    st.html(f'<div class="kt-last"><b>{md}. Spieltag: {s["points"]} Punkte{exp} · {html.escape(s["verdict"])}</b>{lesson}'
+            f'<div style="opacity:.5;margin-top:.25rem;font-size:.78rem">Alle Spiele im Rückblick</div></div>')
 
 
 def page_season(index, mds):
@@ -333,7 +395,9 @@ st.html(CSS)
 status, index, mds, bt = load(_mtime_key())
 season = status.get('season') or (max(mds) if mds else None)
 
-st.markdown('<div style="font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.55;margin:-.5rem 0 .25rem">KickTipp · Häuser Buli Cup</div>', unsafe_allow_html=True)
+_ico = ROOT / 'assets' / 'icon_64.png'
+_img = f'<img src="data:image/png;base64,{base64.b64encode(_ico.read_bytes()).decode()}">' if _ico.exists() else ''
+st.html(f'<div class="kt-brand">{_img}<span>KickTipp · Häuser Buli Cup</span></div>')
 tab_tips, tab_review, tab_season, tab_info = st.tabs(['Tipps', 'Rückblick', 'Saison', 'Info'])
 
 
@@ -348,7 +412,9 @@ def _now_live():
 
 @st.fragment(run_every=60)
 def tips_part():
-    now, tip_md, _, live = _now_live()
+    now, tip_md, review_md, live = _now_live()
+    if review_md is not None and review_md != tip_md:
+        last_teaser(mds, review_md, now, live)
     page_tips(mds, tip_md, status, now, live)
 
 
