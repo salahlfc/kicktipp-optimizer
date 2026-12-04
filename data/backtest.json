@@ -1,5 +1,5 @@
 {
- "signature": "70061c9c891a0d32b6042e97c6182267ac96ded56af8cba499acc91bd5a49a08",
+ "signature": "443dcac2532586f38c5d40a5a0e5df598910ca3d7ae044600d77911ff0e772cc",
  "names": {
   "new": "Neues Quoten-Modell",
   "old": "Alte App (Modell + 30 % Quoten)",
@@ -31,6 +31,11 @@
     "games": 306,
     "points": 309,
     "ppg": 1.01
+   },
+   "2026": {
+    "games": 99,
+    "points": 107,
+    "ppg": 1.081
    }
   },
   "old": {
@@ -58,6 +63,11 @@
     "games": 306,
     "points": 286,
     "ppg": 0.935
+   },
+   "2026": {
+    "games": 99,
+    "points": 86,
+    "ppg": 0.869
    }
   },
   "model": {
@@ -85,28 +95,33 @@
     "games": 306,
     "points": 278,
     "ppg": 0.908
+   },
+   "2026": {
+    "games": 99,
+    "points": 82,
+    "ppg": 0.828
    }
   }
  },
  "total": {
   "new": {
-   "games": 1530,
-   "points": 1431,
-   "ppg": 0.935
+   "games": 1629,
+   "points": 1538,
+   "ppg": 0.944
   },
   "old": {
-   "games": 1530,
-   "points": 1344,
+   "games": 1629,
+   "points": 1430,
    "ppg": 0.878
   },
   "model": {
-   "games": 1530,
-   "points": 1297,
-   "ppg": 0.848
+   "games": 1629,
+   "points": 1379,
+   "ppg": 0.847
   }
  },
- "new_minus_old_ppg": 0.057,
- "se_ppg": 0.023,
+ "new_minus_old_ppg": 0.066,
+ "se_ppg": 0.022,
  "weekly": [
   {
    "season": 2021,
@@ -1426,6 +1441,94 @@
    "games": 9,
    "new": 3,
    "old": 2,
+   "model": 3
+  },
+  {
+   "season": 2026,
+   "week": "2026-08-25",
+   "games": 9,
+   "new": 10,
+   "old": 4,
+   "model": 4
+  },
+  {
+   "season": 2026,
+   "week": "2026-09-01",
+   "games": 9,
+   "new": 6,
+   "old": 4,
+   "model": 6
+  },
+  {
+   "season": 2026,
+   "week": "2026-09-08",
+   "games": 9,
+   "new": 8,
+   "old": 4,
+   "model": 4
+  },
+  {
+   "season": 2026,
+   "week": "2026-09-15",
+   "games": 9,
+   "new": 6,
+   "old": 2,
+   "model": 4
+  },
+  {
+   "season": 2026,
+   "week": "2026-10-06",
+   "games": 9,
+   "new": 14,
+   "old": 10,
+   "model": 10
+  },
+  {
+   "season": 2026,
+   "week": "2026-10-13",
+   "games": 9,
+   "new": 15,
+   "old": 13,
+   "model": 9
+  },
+  {
+   "season": 2026,
+   "week": "2026-10-20",
+   "games": 9,
+   "new": 6,
+   "old": 8,
+   "model": 10
+  },
+  {
+   "season": 2026,
+   "week": "2026-10-27",
+   "games": 9,
+   "new": 10,
+   "old": 10,
+   "model": 4
+  },
+  {
+   "season": 2026,
+   "week": "2026-11-03",
+   "games": 9,
+   "new": 18,
+   "old": 20,
+   "model": 20
+  },
+  {
+   "season": 2026,
+   "week": "2026-11-17",
+   "games": 9,
+   "new": 9,
+   "old": 8,
+   "model": 8
+  },
+  {
+   "season": 2026,
+   "week": "2026-11-24",
+   "games": 9,
+   "new": 5,
+   "old": 3,
    "model": 3
   }
  ]

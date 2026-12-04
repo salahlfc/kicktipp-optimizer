@@ -25,8 +25,14 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 73,
-   "frozen": true
+   "id": 83234,
+   "frozen": true,
+   "result": [
+    3,
+    1
+   ],
+   "points": 0,
+   "review": "HSV setzte sich durch (38 %), getippt war Remis."
   },
   {
    "home": "dortmund",
@@ -51,8 +57,14 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 75,
-   "frozen": true
+   "id": 83228,
+   "frozen": true,
+   "result": [
+    2,
+    1
+   ],
+   "points": 4,
+   "review": "Volltreffer."
   },
   {
    "home": "leipzig",
@@ -77,8 +89,14 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 74,
-   "frozen": true
+   "id": 83229,
+   "frozen": true,
+   "result": [
+    5,
+    2
+   ],
+   "points": 1,
+   "review": "Sieger richtig, Leipzig gewann deutlicher als getippt. 7 Tore statt der erwarteten 3.2."
   },
   {
    "home": "mainz",
@@ -103,8 +121,14 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 76,
-   "frozen": true
+   "id": 83233,
+   "frozen": true,
+   "result": [
+    1,
+    2
+   ],
+   "points": 4,
+   "review": "Volltreffer."
   },
   {
    "home": "paderborn",
@@ -129,8 +153,14 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 77,
-   "frozen": true
+   "id": 83236,
+   "frozen": true,
+   "result": [
+    2,
+    2
+   ],
+   "points": 2,
+   "review": "Remis richtig getippt."
   },
   {
    "home": "stuttgart",
@@ -155,8 +185,14 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 78,
-   "frozen": true
+   "id": 83230,
+   "frozen": true,
+   "result": [
+    1,
+    0
+   ],
+   "points": 2,
+   "review": "Sieger und Tordifferenz richtig. Nur 1 Tor, erwartet waren 3.4."
   },
   {
    "home": "koln",
@@ -181,8 +217,14 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 79,
-   "frozen": true
+   "id": 83235,
+   "frozen": true,
+   "result": [
+    1,
+    2
+   ],
+   "points": 4,
+   "review": "Volltreffer."
   },
   {
    "home": "freiburg",
@@ -207,8 +249,14 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 80,
-   "frozen": true
+   "id": 83232,
+   "frozen": true,
+   "result": [
+    2,
+    0
+   ],
+   "points": 1,
+   "review": "Sieger richtig, Freiburg gewann deutlicher als getippt."
   },
   {
    "home": "hoffenheim",
@@ -233,9 +281,25 @@
     "updated_at": "2026-11-05T17:34:25.522431+01:00",
     "text": "Tipp der alten App (Modell ohne Quoten)."
    },
-   "id": 81,
-   "frozen": true
+   "id": 83231,
+   "frozen": true,
+   "result": [
+    2,
+    1
+   ],
+   "points": 2,
+   "review": "Sieger und Tordifferenz richtig."
   }
  ],
- "summary": null
+ "summary": {
+  "evaluated": 9,
+  "points": 20,
+  "expected": 8.68,
+  "sd": 3.74,
+  "z": 3.02,
+  "tendencies": 8,
+  "exact": 3,
+  "verdict": "Über Erwartung",
+  "lesson": "Starker Spieltag. Gute Tage sind aber genauso Zufall wie schlechte: Das Modell bleibt, wie es ist."
+ }
 }

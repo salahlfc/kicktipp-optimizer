@@ -11,9 +11,14 @@
     "source": "Chat",
     "tip": "3:0"
    },
-   "id": 82,
+   "id": 83237,
    "kickoff": "2026-11-20T19:30:00+00:00",
-   "frozen": true
+   "frozen": true,
+   "result": [
+    1,
+    1
+   ],
+   "points": 0
   },
   {
    "home": "elversberg",
@@ -22,9 +27,14 @@
     "source": "Chat",
     "tip": "2:1"
    },
-   "id": 85,
+   "id": 83245,
    "kickoff": "2026-11-21T14:30:00+00:00",
-   "frozen": true
+   "frozen": true,
+   "result": [
+    0,
+    1
+   ],
+   "points": 0
   },
   {
    "home": "frankfurt",
@@ -33,9 +43,14 @@
     "source": "Chat",
     "tip": "2:1"
    },
-   "id": 87,
+   "id": 83239,
    "kickoff": "2026-11-21T14:30:00+00:00",
-   "frozen": true
+   "frozen": true,
+   "result": [
+    1,
+    0
+   ],
+   "points": 2
   },
   {
    "home": "gladbach",
@@ -44,9 +59,14 @@
     "source": "Chat",
     "tip": "1:2"
    },
-   "id": 86,
+   "id": 83242,
    "kickoff": "2026-11-21T14:30:00+00:00",
-   "frozen": true
+   "frozen": true,
+   "result": [
+    0,
+    1
+   ],
+   "points": 2
   },
   {
    "home": "leverkusen",
@@ -55,9 +75,14 @@
     "source": "Chat",
     "tip": "2:1"
    },
-   "id": 83,
+   "id": 83238,
    "kickoff": "2026-11-21T14:30:00+00:00",
-   "frozen": true
+   "frozen": true,
+   "result": [
+    4,
+    0
+   ],
+   "points": 1
   },
   {
    "home": "union",
@@ -66,16 +91,25 @@
     "source": "Chat",
     "tip": "1:2"
    },
-   "id": 84,
+   "id": 83241,
    "kickoff": "2026-11-21T14:30:00+00:00",
-   "frozen": true
+   "frozen": true,
+   "result": [
+    1,
+    5
+   ],
+   "points": 1
   },
   {
    "home": "schalke",
    "away": "stuttgart",
-   "id": 88,
+   "id": 83244,
    "kickoff": "2026-11-21T17:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "result": [
+    0,
+    0
+   ]
   },
   {
    "home": "augsburg",
@@ -84,16 +118,25 @@
     "source": "Chat",
     "tip": "1:1"
    },
-   "id": 89,
+   "id": 83240,
    "kickoff": "2026-11-22T14:30:00+00:00",
-   "frozen": true
+   "frozen": true,
+   "result": [
+    3,
+    1
+   ],
+   "points": 0
   },
   {
    "home": "bremen",
    "away": "hsv",
-   "id": 90,
+   "id": 83243,
    "kickoff": "2026-11-22T16:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "result": [
+    4,
+    0
+   ]
   }
  ],
  "summary": {
