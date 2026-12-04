@@ -1,0 +1,108 @@
+{
+ "season": 2026,
+ "matchday": 10,
+ "legacy": true,
+ "note": "Nur 7 Tipps aus dem Chat erhalten, ohne Wahrscheinlichkeiten.",
+ "matches": [
+  {
+   "home": "bayern",
+   "away": "koln",
+   "forecast": {
+    "source": "Chat",
+    "tip": "3:0"
+   },
+   "id": 82,
+   "kickoff": "2026-11-20T19:30:00+00:00",
+   "frozen": true
+  },
+  {
+   "home": "elversberg",
+   "away": "freiburg",
+   "forecast": {
+    "source": "Chat",
+    "tip": "2:1"
+   },
+   "id": 85,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true
+  },
+  {
+   "home": "frankfurt",
+   "away": "hoffenheim",
+   "forecast": {
+    "source": "Chat",
+    "tip": "2:1"
+   },
+   "id": 87,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true
+  },
+  {
+   "home": "gladbach",
+   "away": "dortmund",
+   "forecast": {
+    "source": "Chat",
+    "tip": "1:2"
+   },
+   "id": 86,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true
+  },
+  {
+   "home": "leverkusen",
+   "away": "paderborn",
+   "forecast": {
+    "source": "Chat",
+    "tip": "2:1"
+   },
+   "id": 83,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true
+  },
+  {
+   "home": "union",
+   "away": "leipzig",
+   "forecast": {
+    "source": "Chat",
+    "tip": "1:2"
+   },
+   "id": 84,
+   "kickoff": "2026-11-21T14:30:00+00:00",
+   "frozen": true
+  },
+  {
+   "home": "schalke",
+   "away": "stuttgart",
+   "id": 88,
+   "kickoff": "2026-11-21T17:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "augsburg",
+   "away": "mainz",
+   "forecast": {
+    "source": "Chat",
+    "tip": "1:1"
+   },
+   "id": 89,
+   "kickoff": "2026-11-22T14:30:00+00:00",
+   "frozen": true
+  },
+  {
+   "home": "bremen",
+   "away": "hsv",
+   "id": 90,
+   "kickoff": "2026-11-22T16:30:00+00:00",
+   "frozen": false
+  }
+ ],
+ "summary": {
+  "evaluated": 7,
+  "points": 6,
+  "expected": null,
+  "tendencies": 4,
+  "exact": 0,
+  "verdict": "Schwach",
+  "lesson": "Vier von sieben Siegern richtig, kein exaktes Ergebnis. Für diese Tipps gibt es keine gespeicherten Wahrscheinlichkeiten, daher kein fairer Vergleich mit der Erwartung."
+ }
+}
