@@ -386,7 +386,13 @@
     "text": "Frankfurt leicht vorn (46 %).",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": true
+   "frozen": true,
+   "result": [
+    2,
+    1
+   ],
+   "points": 4,
+   "review": "Volltreffer."
   },
   {
    "home": "schalke",
@@ -403,7 +409,7 @@
      "under": 2.37,
      "ah_line": 1.0
     },
-    "odds_fetched": "2026-12-05T18:50:39.661905+00:00",
+    "odds_fetched": "2026-12-05T19:33:18.561193+00:00",
     "tip": "1:2",
     "ep": 1.008,
     "dist": [
@@ -453,7 +459,7 @@
      "under": 3.09,
      "ah_line": 0.5
     },
-    "odds_fetched": "2026-12-05T18:50:39.661905+00:00",
+    "odds_fetched": "2026-12-05T19:33:18.561193+00:00",
     "tip": "1:2",
     "ep": 0.896,
     "dist": [
@@ -490,13 +496,13 @@
   }
  ],
  "summary": {
-  "evaluated": 6,
-  "points": 4,
-  "expected": 5.91,
-  "sd": 2.89,
-  "z": -0.66,
-  "tendencies": 3,
-  "exact": 0,
+  "evaluated": 7,
+  "points": 8,
+  "expected": 6.75,
+  "sd": 3.13,
+  "z": 0.4,
+  "tendencies": 4,
+  "exact": 1,
   "verdict": "Läuft noch",
   "lesson": null
  }

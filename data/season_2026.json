@@ -1580,17 +1580,14 @@
   "kickoff": "2026-12-05T17:30:00+00:00",
   "home": "frankfurt",
   "away": "bremen",
-  "finished": false,
-  "hg": null,
-  "ag": null,
+  "finished": true,
+  "hg": 2,
+  "ag": 1,
   "ht": [
-   0,
-   0
-  ],
-  "live": [
    1,
    1
-  ]
+  ],
+  "live": null
  },
  {
   "id": 83262,
