@@ -1490,10 +1490,13 @@
   "kickoff": "2026-12-04T19:30:00+00:00",
   "home": "bayern",
   "away": "paderborn",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 1,
+  "ag": 0,
+  "ht": [
+   1,
+   0
+  ],
   "live": null
  },
  {
