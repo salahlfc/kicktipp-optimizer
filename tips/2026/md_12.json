@@ -106,7 +106,13 @@
     "text": "Augsburg leicht vorn (47 %).",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    2,
+    0
+   ],
+   "points": 1,
+   "review": "Sieger richtig, Augsburg gewann deutlicher als getippt."
   },
   {
    "home": "freiburg",
@@ -156,7 +162,13 @@
     "text": "Freiburg leicht vorn (52 %).",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    1,
+    1
+   ],
+   "points": 0,
+   "review": "Remis – dafür sprachen nur 24 %."
   },
   {
    "home": "leipzig",
@@ -206,7 +218,13 @@
     "text": "Leipzig klarer Favorit (62 %). Viele Tore erwartet.",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    1,
+    3
+   ],
+   "points": 0,
+   "review": "Überraschung: Mainz gewann, nur 18 % Chance."
   },
   {
    "home": "leverkusen",
@@ -256,7 +274,13 @@
     "text": "Leverkusen klarer Favorit (74 %). Viele Tore erwartet.",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    3,
+    1
+   ],
+   "points": 2,
+   "review": "Sieger und Tordifferenz richtig."
   },
   {
    "home": "union",
@@ -306,7 +330,13 @@
     "text": "Offenes Spiel: 39 % / 28 % / 34 %.",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    1,
+    2
+   ],
+   "points": 0,
+   "review": "HSV setzte sich durch (34 %), getippt war Remis."
   },
   {
    "home": "frankfurt",
@@ -356,7 +386,7 @@
     "text": "Frankfurt leicht vorn (46 %).",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": false
+   "frozen": true
   },
   {
    "home": "schalke",
@@ -373,7 +403,7 @@
      "under": 2.37,
      "ah_line": 1.0
     },
-    "odds_fetched": "2026-12-05T14:25:11.982502+00:00",
+    "odds_fetched": "2026-12-05T18:50:39.661905+00:00",
     "tip": "1:2",
     "ep": 1.008,
     "dist": [
@@ -423,7 +453,7 @@
      "under": 3.09,
      "ah_line": 0.5
     },
-    "odds_fetched": "2026-12-05T14:25:11.982502+00:00",
+    "odds_fetched": "2026-12-05T18:50:39.661905+00:00",
     "tip": "1:2",
     "ep": 0.896,
     "dist": [
@@ -460,12 +490,12 @@
   }
  ],
  "summary": {
-  "evaluated": 1,
-  "points": 1,
-  "expected": 1.19,
-  "sd": 0.99,
-  "z": -0.19,
-  "tendencies": 1,
+  "evaluated": 6,
+  "points": 4,
+  "expected": 5.91,
+  "sd": 2.89,
+  "z": -0.66,
+  "tendencies": 3,
   "exact": 0,
   "verdict": "Läuft noch",
   "lesson": null

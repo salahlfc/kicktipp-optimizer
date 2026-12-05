@@ -1505,10 +1505,13 @@
   "kickoff": "2026-12-05T14:30:00+00:00",
   "home": "leipzig",
   "away": "mainz",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 1,
+  "ag": 3,
+  "ht": [
+   1,
+   1
+  ],
   "live": null
  },
  {
@@ -1517,10 +1520,13 @@
   "kickoff": "2026-12-05T14:30:00+00:00",
   "home": "leverkusen",
   "away": "gladbach",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 3,
+  "ag": 1,
+  "ht": [
+   0,
+   1
+  ],
   "live": null
  },
  {
@@ -1529,10 +1535,13 @@
   "kickoff": "2026-12-05T14:30:00+00:00",
   "home": "freiburg",
   "away": "hoffenheim",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 1,
+  "ag": 1,
+  "ht": [
+   1,
+   1
+  ],
   "live": null
  },
  {
@@ -1541,10 +1550,13 @@
   "kickoff": "2026-12-05T14:30:00+00:00",
   "home": "augsburg",
   "away": "koln",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 2,
+  "ag": 0,
+  "ht": [
+   0,
+   0
+  ],
   "live": null
  },
  {
@@ -1553,10 +1565,13 @@
   "kickoff": "2026-12-05T14:30:00+00:00",
   "home": "union",
   "away": "hsv",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 1,
+  "ag": 2,
+  "ht": [
+   1,
+   1
+  ],
   "live": null
  },
  {
@@ -1568,8 +1583,14 @@
   "finished": false,
   "hg": null,
   "ag": null,
-  "ht": null,
-  "live": null
+  "ht": [
+   0,
+   0
+  ],
+  "live": [
+   1,
+   1
+  ]
  },
  {
   "id": 83262,
