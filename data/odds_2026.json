@@ -124,7 +124,7 @@
   "ah_line": 1.0,
   "ah_home": 1.74,
   "ah_away": 2.01,
-  "fetched_at": "2026-12-06T02:43:56.816140+00:00",
+  "fetched_at": "2026-12-06T14:27:45.287510+00:00",
   "result": null
  },
  "elversberg|stuttgart": {
@@ -140,7 +140,7 @@
   "ah_line": 0.5,
   "ah_home": 1.91,
   "ah_away": 1.81,
-  "fetched_at": "2026-12-06T02:43:56.816140+00:00",
+  "fetched_at": "2026-12-06T14:27:45.287510+00:00",
   "result": null
  }
 }
