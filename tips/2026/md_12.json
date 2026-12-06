@@ -442,7 +442,13 @@
     "text": "Dortmund leicht vorn (58 %).",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    0,
+    1
+   ],
+   "points": 2,
+   "review": "Sieger und Tordifferenz richtig. Nur 1 Tor, erwartet waren 3.1."
   },
   {
    "home": "elversberg",
@@ -492,18 +498,24 @@
     "text": "Stuttgart leicht vorn (51 %). Viele Tore erwartet.",
     "updated_at": "2026-12-04T17:51:24.727747+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    5,
+    2
+   ],
+   "points": 0,
+   "review": "Überraschung: Elversberg gewann, nur 27 % Chance. 7 Tore statt der erwarteten 3.6."
   }
  ],
  "summary": {
-  "evaluated": 7,
-  "points": 8,
-  "expected": 6.75,
-  "sd": 3.13,
-  "z": 0.4,
-  "tendencies": 4,
+  "evaluated": 9,
+  "points": 10,
+  "expected": 8.65,
+  "sd": 3.55,
+  "z": 0.38,
+  "tendencies": 5,
   "exact": 1,
-  "verdict": "Läuft noch",
-  "lesson": null
+  "verdict": "Im Rahmen",
+  "lesson": "Auffällig: deutlich weniger Tore als erwartet (27 statt 31), ein Favorit hat nicht gewonnen. Gelernt: Das Verfahren funktioniert wie geplant, keine Änderung nötig."
  }
 }

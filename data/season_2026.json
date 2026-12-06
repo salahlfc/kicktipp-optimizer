@@ -1595,10 +1595,13 @@
   "kickoff": "2026-12-06T14:30:00+00:00",
   "home": "schalke",
   "away": "dortmund",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 0,
+  "ag": 1,
+  "ht": [
+   0,
+   1
+  ],
   "live": null
  },
  {
@@ -1607,10 +1610,13 @@
   "kickoff": "2026-12-06T16:30:00+00:00",
   "home": "elversberg",
   "away": "stuttgart",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 5,
+  "ag": 2,
+  "ht": [
+   3,
+   0
+  ],
   "live": null
  },
  {
