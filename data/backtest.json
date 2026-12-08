@@ -1,5 +1,5 @@
 {
- "signature": "443dcac2532586f38c5d40a5a0e5df598910ca3d7ae044600d77911ff0e772cc",
+ "signature": "e3e712210910a7322caeebaf279c17d00aaea9107331326142cf8ad8353233a1",
  "names": {
   "new": "Neues Quoten-Modell",
   "old": "Alte App (Modell + 30 % Quoten)",
@@ -33,9 +33,9 @@
     "ppg": 1.01
    },
    "2026": {
-    "games": 99,
-    "points": 107,
-    "ppg": 1.081
+    "games": 108,
+    "points": 117,
+    "ppg": 1.083
    }
   },
   "old": {
@@ -65,9 +65,9 @@
     "ppg": 0.935
    },
    "2026": {
-    "games": 99,
-    "points": 86,
-    "ppg": 0.869
+    "games": 108,
+    "points": 97,
+    "ppg": 0.898
    }
   },
   "model": {
@@ -97,30 +97,30 @@
     "ppg": 0.908
    },
    "2026": {
-    "games": 99,
-    "points": 82,
-    "ppg": 0.828
+    "games": 108,
+    "points": 93,
+    "ppg": 0.861
    }
   }
  },
  "total": {
   "new": {
-   "games": 1629,
-   "points": 1538,
-   "ppg": 0.944
+   "games": 1638,
+   "points": 1548,
+   "ppg": 0.945
   },
   "old": {
-   "games": 1629,
-   "points": 1430,
-   "ppg": 0.878
+   "games": 1638,
+   "points": 1441,
+   "ppg": 0.88
   },
   "model": {
-   "games": 1629,
-   "points": 1379,
-   "ppg": 0.847
+   "games": 1638,
+   "points": 1390,
+   "ppg": 0.849
   }
  },
- "new_minus_old_ppg": 0.066,
+ "new_minus_old_ppg": 0.065,
  "se_ppg": 0.022,
  "weekly": [
   {
@@ -1530,6 +1530,14 @@
    "new": 5,
    "old": 3,
    "model": 3
+  },
+  {
+   "season": 2026,
+   "week": "2026-12-01",
+   "games": 9,
+   "new": 10,
+   "old": 11,
+   "model": 11
   }
  ]
 }
