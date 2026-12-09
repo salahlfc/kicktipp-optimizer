@@ -49,35 +49,210 @@
    "away": "paderborn",
    "id": 83277,
    "kickoff": "2026-12-19T14:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "2:1",
+    "ep": 0.801,
+    "dist": [
+     0.5843,
+     0.2087,
+     0.1177,
+     0.0893
+    ],
+    "alternatives": [
+     {
+      "tip": "1:0",
+      "ep": 0.787
+     },
+     {
+      "tip": "1:1",
+      "ep": 0.772
+     },
+     {
+      "tip": "3:2",
+      "ep": 0.683
+     }
+    ],
+    "p_home": 0.4157,
+    "p_draw": 0.2622,
+    "p_away": 0.3222,
+    "p_exact": 0.0893,
+    "xg_home": 1.53,
+    "xg_away": 1.32,
+    "model_tip": "2:1",
+    "text": "Offenes Spiel: 42 % / 26 % / 32 %.",
+    "updated_at": "2026-12-09T19:00:27.210758+00:00"
+   }
   },
   {
    "home": "elversberg",
    "away": "hsv",
    "id": 83281,
    "kickoff": "2026-12-19T14:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "2:1",
+    "ep": 0.951,
+    "dist": [
+     0.453,
+     0.3328,
+     0.1191,
+     0.0951
+    ],
+    "alternatives": [
+     {
+      "tip": "1:0",
+      "ep": 0.888
+     },
+     {
+      "tip": "2:0",
+      "ep": 0.857
+     },
+     {
+      "tip": "3:2",
+      "ep": 0.849
+     }
+    ],
+    "p_home": 0.547,
+    "p_draw": 0.2197,
+    "p_away": 0.2333,
+    "p_exact": 0.0951,
+    "xg_home": 2.1,
+    "xg_away": 1.33,
+    "model_tip": "2:1",
+    "text": "Elversberg leicht vorn (55 %).",
+    "updated_at": "2026-12-09T19:00:27.210758+00:00"
+   }
   },
   {
    "home": "leverkusen",
    "away": "frankfurt",
    "id": 83275,
    "kickoff": "2026-12-19T14:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "2:1",
+    "ep": 1.019,
+    "dist": [
+     0.3678,
+     0.4257,
+     0.1165,
+     0.0901
+    ],
+    "alternatives": [
+     {
+      "tip": "3:1",
+      "ep": 0.967
+     },
+     {
+      "tip": "2:0",
+      "ep": 0.953
+     },
+     {
+      "tip": "1:0",
+      "ep": 0.939
+     }
+    ],
+    "p_home": 0.6322,
+    "p_draw": 0.1874,
+    "p_away": 0.1803,
+    "p_exact": 0.0901,
+    "xg_home": 2.52,
+    "xg_away": 1.32,
+    "model_tip": "2:1",
+    "text": "Leverkusen klarer Favorit (63 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-09T19:00:27.210758+00:00"
+   }
   },
   {
    "home": "mainz",
    "away": "koln",
    "id": 83278,
    "kickoff": "2026-12-19T14:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "2:1",
+    "ep": 0.937,
+    "dist": [
+     0.4815,
+     0.2947,
+     0.1265,
+     0.0973
+    ],
+    "alternatives": [
+     {
+      "tip": "1:0",
+      "ep": 0.912
+     },
+     {
+      "tip": "2:0",
+      "ep": 0.844
+     },
+     {
+      "tip": "3:2",
+      "ep": 0.812
+     }
+    ],
+    "p_home": 0.5185,
+    "p_draw": 0.2417,
+    "p_away": 0.2398,
+    "p_exact": 0.0973,
+    "xg_home": 1.82,
+    "xg_away": 1.18,
+    "model_tip": "2:1",
+    "text": "Mainz leicht vorn (52 %).",
+    "updated_at": "2026-12-09T19:00:27.210758+00:00"
+   }
   },
   {
    "home": "leipzig",
    "away": "dortmund",
    "id": 83274,
    "kickoff": "2026-12-19T17:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "2:1",
+    "ep": 0.754,
+    "dist": [
+     0.6101,
+     0.1969,
+     0.1073,
+     0.0857
+    ],
+    "alternatives": [
+     {
+      "tip": "1:1",
+      "ep": 0.729
+     },
+     {
+      "tip": "1:0",
+      "ep": 0.713
+     },
+     {
+      "tip": "1:2",
+      "ep": 0.708
+     }
+    ],
+    "p_home": 0.3899,
+    "p_draw": 0.2503,
+    "p_away": 0.3598,
+    "p_exact": 0.0857,
+    "xg_home": 1.59,
+    "xg_away": 1.52,
+    "model_tip": "2:1",
+    "text": "Offenes Spiel: 39 % / 25 % / 36 %.",
+    "updated_at": "2026-12-09T19:00:27.210758+00:00"
+   }
   },
   {
    "home": "freiburg",
