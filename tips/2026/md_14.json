@@ -1,0 +1,105 @@
+{
+ "season": 2026,
+ "matchday": 14,
+ "matches": [
+  {
+   "home": "bayern",
+   "away": "bremen",
+   "id": 83273,
+   "kickoff": "2026-12-18T19:30:00+00:00",
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "3:1",
+    "ep": 1.183,
+    "dist": [
+     0.1771,
+     0.6249,
+     0.1171,
+     0.0809
+    ],
+    "alternatives": [
+     {
+      "tip": "2:0",
+      "ep": 1.177
+     },
+     {
+      "tip": "3:0",
+      "ep": 1.175
+     },
+     {
+      "tip": "4:1",
+      "ep": 1.136
+     }
+    ],
+    "p_home": 0.8229,
+    "p_draw": 0.1115,
+    "p_away": 0.0656,
+    "p_exact": 0.0809,
+    "xg_home": 3.32,
+    "xg_away": 0.93,
+    "model_tip": "3:1",
+    "text": "Bayern klarer Favorit (82 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-09T01:27:42.313282+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "augsburg",
+   "away": "paderborn",
+   "id": 83277,
+   "kickoff": "2026-12-19T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "elversberg",
+   "away": "hsv",
+   "id": 83281,
+   "kickoff": "2026-12-19T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "leverkusen",
+   "away": "frankfurt",
+   "id": 83275,
+   "kickoff": "2026-12-19T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "mainz",
+   "away": "koln",
+   "id": 83278,
+   "kickoff": "2026-12-19T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "leipzig",
+   "away": "dortmund",
+   "id": 83274,
+   "kickoff": "2026-12-19T17:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "freiburg",
+   "away": "stuttgart",
+   "id": 83276,
+   "kickoff": "2026-12-20T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "union",
+   "away": "hoffenheim",
+   "id": 83279,
+   "kickoff": "2026-12-20T16:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "schalke",
+   "away": "gladbach",
+   "id": 83280,
+   "kickoff": "2026-12-20T18:30:00+00:00",
+   "frozen": false
+  }
+ ],
+ "summary": null
+}
