@@ -259,21 +259,126 @@
    "away": "stuttgart",
    "id": 83276,
    "kickoff": "2026-12-20T14:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "2:1",
+    "ep": 0.765,
+    "dist": [
+     0.5985,
+     0.2091,
+     0.1065,
+     0.0858
+    ],
+    "alternatives": [
+     {
+      "tip": "1:0",
+      "ep": 0.712
+     },
+     {
+      "tip": "1:1",
+      "ep": 0.702
+     },
+     {
+      "tip": "1:2",
+      "ep": 0.696
+     }
+    ],
+    "p_home": 0.4015,
+    "p_draw": 0.2431,
+    "p_away": 0.3555,
+    "p_exact": 0.0858,
+    "xg_home": 1.68,
+    "xg_away": 1.57,
+    "model_tip": "2:1",
+    "text": "Offenes Spiel: 40 % / 24 % / 36 %.",
+    "updated_at": "2026-12-10T20:56:14.016387+00:00"
+   }
   },
   {
    "home": "union",
    "away": "hoffenheim",
    "id": 83279,
    "kickoff": "2026-12-20T16:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "1:2",
+    "ep": 0.791,
+    "dist": [
+     0.5871,
+     0.2119,
+     0.1123,
+     0.0887
+    ],
+    "alternatives": [
+     {
+      "tip": "0:1",
+      "ep": 0.756
+     },
+     {
+      "tip": "1:1",
+      "ep": 0.739
+     },
+     {
+      "tip": "2:3",
+      "ep": 0.682
+     }
+    ],
+    "p_home": 0.3342,
+    "p_draw": 0.2529,
+    "p_away": 0.4129,
+    "p_exact": 0.0887,
+    "xg_home": 1.43,
+    "xg_away": 1.61,
+    "model_tip": "1:2",
+    "text": "Offenes Spiel: 33 % / 25 % / 41 %.",
+    "updated_at": "2026-12-10T20:56:14.016387+00:00"
+   }
   },
   {
    "home": "schalke",
    "away": "gladbach",
    "id": 83280,
    "kickoff": "2026-12-20T18:30:00+00:00",
-   "frozen": false
+   "frozen": false,
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "1:1",
+    "ep": 0.86,
+    "dist": [
+     0.7082,
+     0.0,
+     0.1538,
+     0.138
+    ],
+    "alternatives": [
+     {
+      "tip": "0:1",
+      "ep": 0.808
+     },
+     {
+      "tip": "0:0",
+      "ep": 0.783
+     },
+     {
+      "tip": "1:2",
+      "ep": 0.756
+     }
+    ],
+    "p_home": 0.3265,
+    "p_draw": 0.2918,
+    "p_away": 0.3816,
+    "p_exact": 0.138,
+    "xg_home": 1.14,
+    "xg_away": 1.25,
+    "model_tip": "1:1",
+    "text": "Offenes Spiel: 33 % / 29 % / 38 %. Wenig Tore erwartet.",
+    "updated_at": "2026-12-10T20:56:14.016387+00:00"
+   }
   }
  ],
  "summary": null
