@@ -1625,10 +1625,13 @@
   "kickoff": "2026-12-11T19:30:00+00:00",
   "home": "hsv",
   "away": "schalke",
-  "finished": false,
-  "hg": null,
-  "ag": null,
-  "ht": null,
+  "finished": true,
+  "hg": 1,
+  "ag": 3,
+  "ht": [
+   0,
+   3
+  ],
   "live": null
  },
  {
