@@ -156,7 +156,7 @@
   "ah_line": -1.0,
   "ah_home": 1.82,
   "ah_away": 1.93,
-  "fetched_at": "2026-12-11T22:00:04.791008+00:00",
+  "fetched_at": "2026-12-12T03:30:59.240000+00:00",
   "result": null
  },
  "koln|leipzig": {
@@ -172,7 +172,7 @@
   "ah_line": 0.5,
   "ah_home": 1.91,
   "ah_away": 1.83,
-  "fetched_at": "2026-12-11T22:00:04.791008+00:00",
+  "fetched_at": "2026-12-12T03:30:59.240000+00:00",
   "result": null
  },
  "paderborn|elversberg": {
@@ -188,7 +188,7 @@
   "ah_line": -0.25,
   "ah_home": 1.96,
   "ah_away": 1.78,
-  "fetched_at": "2026-12-11T22:00:04.791008+00:00",
+  "fetched_at": "2026-12-12T03:30:59.240000+00:00",
   "result": null
  },
  "stuttgart|union": {
@@ -204,7 +204,7 @@
   "ah_line": -1.25,
   "ah_home": 1.75,
   "ah_away": 2.0,
-  "fetched_at": "2026-12-11T22:00:04.791008+00:00",
+  "fetched_at": "2026-12-12T03:30:59.240000+00:00",
   "result": null
  },
  "gladbach|frankfurt": {
@@ -220,7 +220,7 @@
   "ah_line": 0.25,
   "ah_home": 1.87,
   "ah_away": 1.88,
-  "fetched_at": "2026-12-11T22:00:04.791008+00:00",
+  "fetched_at": "2026-12-12T03:30:59.240000+00:00",
   "result": null
  },
  "mainz|freiburg": {
@@ -236,7 +236,7 @@
   "ah_line": -0.25,
   "ah_home": 2.0,
   "ah_away": 1.76,
-  "fetched_at": "2026-12-11T22:00:04.791008+00:00",
+  "fetched_at": "2026-12-12T03:30:59.240000+00:00",
   "result": null
  },
  "hoffenheim|bayern": {
@@ -252,7 +252,7 @@
   "ah_line": 0.75,
   "ah_home": 1.84,
   "ah_away": 1.9,
-  "fetched_at": "2026-12-11T22:00:04.791008+00:00",
+  "fetched_at": "2026-12-12T03:30:59.240000+00:00",
   "result": null
  },
  "bremen|leverkusen": {
@@ -268,7 +268,7 @@
   "ah_line": 0.5,
   "ah_home": 1.94,
   "ah_away": 1.79,
-  "fetched_at": "2026-12-11T22:00:04.791008+00:00",
+  "fetched_at": "2026-12-12T03:30:59.240000+00:00",
   "result": null
  }
 }
