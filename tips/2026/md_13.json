@@ -98,7 +98,13 @@
     "text": "Dortmund leicht vorn (62 %). Viele Tore erwartet.",
     "updated_at": "2026-12-11T22:00:04.791008+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    4,
+    2
+   ],
+   "points": 1,
+   "review": "Sieger richtig, Dortmund gewann deutlicher als getippt."
   },
   {
    "home": "koln",
@@ -148,7 +154,13 @@
     "text": "Leipzig leicht vorn (51 %). Viele Tore erwartet.",
     "updated_at": "2026-12-11T22:00:04.791008+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    4,
+    1
+   ],
+   "points": 0,
+   "review": "Überraschung: Köln gewann, nur 26 % Chance."
   },
   {
    "home": "paderborn",
@@ -198,7 +210,13 @@
     "text": "Offenes Spiel: 41 % / 25 % / 34 %.",
     "updated_at": "2026-12-11T22:00:04.791008+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    1,
+    4
+   ],
+   "points": 0,
+   "review": "Falscher Sieger: Elversberg gewann (34 % Chance)."
   },
   {
    "home": "stuttgart",
@@ -248,7 +266,13 @@
     "text": "Stuttgart klarer Favorit (68 %). Viele Tore erwartet.",
     "updated_at": "2026-12-11T22:00:04.791008+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    2,
+    1
+   ],
+   "points": 4,
+   "review": "Volltreffer."
   },
   {
    "home": "gladbach",
@@ -298,7 +322,13 @@
     "text": "Offenes Spiel: 33 % / 24 % / 43 %. Viele Tore erwartet.",
     "updated_at": "2026-12-11T22:00:04.791008+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    2,
+    2
+   ],
+   "points": 0,
+   "review": "Remis – dafür sprachen nur 24 %."
   },
   {
    "home": "mainz",
@@ -315,7 +345,7 @@
      "under": 2.09,
      "ah_line": -0.25
     },
-    "odds_fetched": "2026-12-12T11:29:34.926714+00:00",
+    "odds_fetched": "2026-12-12T20:47:14.242506+00:00",
     "tip": "1:1",
     "ep": 0.791,
     "dist": [
@@ -365,7 +395,7 @@
      "under": 3.47,
      "ah_line": 0.75
     },
-    "odds_fetched": "2026-12-12T11:29:34.926714+00:00",
+    "odds_fetched": "2026-12-12T20:47:14.242506+00:00",
     "tip": "1:2",
     "ep": 0.918,
     "dist": [
@@ -415,7 +445,7 @@
      "under": 3.07,
      "ah_line": 0.5
     },
-    "odds_fetched": "2026-12-12T11:29:34.926714+00:00",
+    "odds_fetched": "2026-12-12T20:47:14.242506+00:00",
     "tip": "1:2",
     "ep": 0.904,
     "dist": [
@@ -452,13 +482,13 @@
   }
  ],
  "summary": {
-  "evaluated": 1,
-  "points": 0,
-  "expected": 1.03,
-  "sd": 1.38,
-  "z": -0.74,
-  "tendencies": 0,
-  "exact": 0,
+  "evaluated": 6,
+  "points": 5,
+  "expected": 5.59,
+  "sd": 2.97,
+  "z": -0.2,
+  "tendencies": 2,
+  "exact": 1,
   "verdict": "Läuft noch",
   "lesson": null
  }
