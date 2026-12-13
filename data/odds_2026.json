@@ -236,7 +236,7 @@
   "ah_line": -0.25,
   "ah_home": 2.0,
   "ah_away": 1.76,
-  "fetched_at": "2026-12-13T05:59:37.356130+00:00",
+  "fetched_at": "2026-12-13T06:38:59.081274+00:00",
   "result": null
  },
  "hoffenheim|bayern": {
@@ -252,7 +252,7 @@
   "ah_line": 0.75,
   "ah_home": 1.84,
   "ah_away": 1.9,
-  "fetched_at": "2026-12-13T05:59:37.356130+00:00",
+  "fetched_at": "2026-12-13T06:38:59.081274+00:00",
   "result": null
  },
  "bremen|leverkusen": {
@@ -268,7 +268,7 @@
   "ah_line": 0.5,
   "ah_home": 1.94,
   "ah_away": 1.79,
-  "fetched_at": "2026-12-13T05:59:37.356130+00:00",
+  "fetched_at": "2026-12-13T06:38:59.081274+00:00",
   "result": null
  }
 }
