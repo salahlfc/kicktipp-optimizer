@@ -378,7 +378,13 @@
     "text": "Offenes Spiel: 40 % / 27 % / 33 %.",
     "updated_at": "2026-12-11T22:00:04.791008+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    1,
+    4
+   ],
+   "points": 0,
+   "review": "Freiburg setzte sich durch (33 %), getippt war Remis."
   },
   {
    "home": "hoffenheim",
@@ -428,7 +434,13 @@
     "text": "Bayern leicht vorn (54 %). Viele Tore erwartet.",
     "updated_at": "2026-12-11T22:00:04.791008+00:00"
    },
-   "frozen": false
+   "frozen": true,
+   "result": [
+    3,
+    1
+   ],
+   "points": 0,
+   "review": "Überraschung: Hoffenheim gewann, nur 24 % Chance."
   },
   {
    "home": "bremen",
@@ -478,15 +490,15 @@
     "text": "Leverkusen leicht vorn (52 %). Viele Tore erwartet.",
     "updated_at": "2026-12-11T22:00:04.791008+00:00"
    },
-   "frozen": false
+   "frozen": true
   }
  ],
  "summary": {
-  "evaluated": 6,
+  "evaluated": 8,
   "points": 5,
-  "expected": 5.59,
-  "sd": 2.97,
-  "z": -0.2,
+  "expected": 7.3,
+  "sd": 3.48,
+  "z": -0.66,
   "tendencies": 2,
   "exact": 1,
   "verdict": "Läuft noch",
