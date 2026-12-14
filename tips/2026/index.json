@@ -130,17 +130,17 @@
    "first_kickoff": "2026-12-11T19:30:00+00:00",
    "last_kickoff": "2026-12-13T18:30:00+00:00",
    "tips": 9,
-   "finished": 8,
+   "finished": 9,
    "summary": {
-    "evaluated": 8,
-    "points": 5,
-    "expected": 7.3,
-    "sd": 3.48,
-    "z": -0.66,
-    "tendencies": 2,
+    "evaluated": 9,
+    "points": 6,
+    "expected": 8.2,
+    "sd": 3.68,
+    "z": -0.6,
+    "tendencies": 3,
     "exact": 1,
-    "verdict": "Läuft noch",
-    "lesson": null
+    "verdict": "Im Rahmen",
+    "lesson": "Auffällig: deutlich mehr Tore als erwartet (39 statt 30). Gelernt: Das Verfahren funktioniert wie geplant, keine Änderung nötig."
    }
   },
   {
@@ -312,5 +312,5 @@
    "summary": null
   }
  ],
- "season_lesson": "Noch zu wenige Spieltage für ein Urteil über das Modell."
+ "season_lesson": "36 statt 26 erwarteter Punkte: besser als erwartet."
 }
