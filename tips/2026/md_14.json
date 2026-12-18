@@ -8,39 +8,47 @@
    "id": 83273,
    "kickoff": "2026-12-18T19:30:00+00:00",
    "forecast": {
-    "source": "Modell",
-    "odds": null,
-    "tip": "3:1",
-    "ep": 1.179,
+    "source": "Quoten",
+    "odds": {
+     "h": 1.32,
+     "d": 5.85,
+     "a": 7.28,
+     "over": 1.24,
+     "under": 3.82,
+     "ah_line": -1.5
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
+    "tip": "2:1",
+    "ep": 1.086,
     "dist": [
-     0.1826,
-     0.6186,
-     0.1176,
-     0.0813
+     0.2836,
+     0.5198,
+     0.1103,
+     0.0863
     ],
     "alternatives": [
      {
+      "tip": "3:1",
+      "ep": 1.076
+     },
+     {
       "tip": "2:0",
-      "ep": 1.174
+      "ep": 1.064
      },
      {
-      "tip": "3:0",
-      "ep": 1.168
-     },
-     {
-      "tip": "2:1",
-      "ep": 1.135
+      "tip": "1:0",
+      "ep": 1.011
      }
     ],
-    "p_home": 0.8174,
-    "p_draw": 0.1145,
-    "p_away": 0.0681,
-    "p_exact": 0.0813,
-    "xg_home": 3.28,
-    "xg_away": 0.94,
+    "p_home": 0.7164,
+    "p_draw": 0.1604,
+    "p_away": 0.1232,
+    "p_exact": 0.0863,
+    "xg_home": 2.82,
+    "xg_away": 1.15,
     "model_tip": "3:1",
-    "text": "Bayern klarer Favorit (82 %). Viele Tore erwartet.",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "text": "Bayern klarer Favorit (72 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    },
    "frozen": false
   },
@@ -51,39 +59,47 @@
    "kickoff": "2026-12-19T14:30:00+00:00",
    "frozen": false,
    "forecast": {
-    "source": "Modell",
-    "odds": null,
+    "source": "Quoten",
+    "odds": {
+     "h": 1.62,
+     "d": 4.42,
+     "a": 4.51,
+     "over": 1.35,
+     "under": 3.09,
+     "ah_line": -1.0
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
     "tip": "2:1",
-    "ep": 0.857,
+    "ep": 0.981,
     "dist": [
-     0.5418,
-     0.2456,
-     0.1194,
-     0.0932
+     0.4164,
+     0.3741,
+     0.1157,
+     0.0938
     ],
     "alternatives": [
      {
       "tip": "1:0",
-      "ep": 0.827
+      "ep": 0.903
+     },
+     {
+      "tip": "3:1",
+      "ep": 0.902
      },
      {
       "tip": "2:0",
-      "ep": 0.741
-     },
-     {
-      "tip": "3:2",
-      "ep": 0.739
+      "ep": 0.902
      }
     ],
-    "p_home": 0.4582,
-    "p_draw": 0.2513,
-    "p_away": 0.2906,
-    "p_exact": 0.0932,
-    "xg_home": 1.69,
-    "xg_away": 1.31,
+    "p_home": 0.5836,
+    "p_draw": 0.2113,
+    "p_away": 0.2051,
+    "p_exact": 0.0938,
+    "xg_home": 2.28,
+    "xg_away": 1.32,
     "model_tip": "2:1",
-    "text": "Augsburg leicht vorn (46 %).",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "text": "Augsburg leicht vorn (58 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    }
   },
   {
@@ -93,39 +109,47 @@
    "kickoff": "2026-12-19T14:30:00+00:00",
    "frozen": false,
    "forecast": {
-    "source": "Modell",
-    "odds": null,
+    "source": "Quoten",
+    "odds": {
+     "h": 1.75,
+     "d": 4.02,
+     "a": 4.07,
+     "over": 1.5,
+     "under": 2.48,
+     "ah_line": -0.75
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
     "tip": "2:1",
-    "ep": 1.01,
+    "ep": 0.959,
     "dist": [
-     0.3906,
-     0.3971,
-     0.1185,
-     0.0939
+     0.4547,
+     0.3262,
+     0.1216,
+     0.0974
     ],
     "alternatives": [
      {
-      "tip": "2:0",
-      "ep": 0.938
-     },
-     {
       "tip": "1:0",
-      "ep": 0.938
+      "ep": 0.91
      },
      {
-      "tip": "3:1",
-      "ep": 0.938
+      "tip": "2:0",
+      "ep": 0.872
+     },
+     {
+      "tip": "3:2",
+      "ep": 0.844
      }
     ],
-    "p_home": 0.6094,
-    "p_draw": 0.1996,
-    "p_away": 0.1909,
-    "p_exact": 0.0939,
-    "xg_home": 2.35,
-    "xg_away": 1.27,
+    "p_home": 0.5453,
+    "p_draw": 0.23,
+    "p_away": 0.2247,
+    "p_exact": 0.0974,
+    "xg_home": 1.99,
+    "xg_away": 1.23,
     "model_tip": "2:1",
-    "text": "Elversberg leicht vorn (61 %). Viele Tore erwartet.",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "text": "Elversberg leicht vorn (55 %).",
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    }
   },
   {
@@ -135,39 +159,47 @@
    "kickoff": "2026-12-19T14:30:00+00:00",
    "frozen": false,
    "forecast": {
-    "source": "Modell",
-    "odds": null,
+    "source": "Quoten",
+    "odds": {
+     "h": 1.45,
+     "d": 5.23,
+     "a": 5.3,
+     "over": 1.22,
+     "under": 4.07,
+     "ah_line": -1.25
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
     "tip": "2:1",
-    "ep": 1.025,
+    "ep": 1.018,
     "dist": [
-     0.3623,
-     0.4309,
-     0.1164,
-     0.0904
+     0.3541,
+     0.4453,
+     0.115,
+     0.0856
     ],
     "alternatives": [
      {
       "tip": "3:1",
-      "ep": 0.975
+      "ep": 0.982
      },
      {
       "tip": "2:0",
-      "ep": 0.962
+      "ep": 0.954
      },
      {
-      "tip": "1:0",
-      "ep": 0.947
+      "tip": "3:2",
+      "ep": 0.952
      }
     ],
-    "p_home": 0.6377,
-    "p_draw": 0.1866,
-    "p_away": 0.1757,
-    "p_exact": 0.0904,
-    "xg_home": 2.53,
-    "xg_away": 1.3,
+    "p_home": 0.6459,
+    "p_draw": 0.1786,
+    "p_away": 0.1755,
+    "p_exact": 0.0856,
+    "xg_home": 2.67,
+    "xg_away": 1.38,
     "model_tip": "2:1",
-    "text": "Leverkusen klarer Favorit (64 %). Viele Tore erwartet.",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "text": "Leverkusen klarer Favorit (65 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    }
   },
   {
@@ -177,39 +209,47 @@
    "kickoff": "2026-12-19T14:30:00+00:00",
    "frozen": false,
    "forecast": {
-    "source": "Modell",
-    "odds": null,
+    "source": "Quoten",
+    "odds": {
+     "h": 1.97,
+     "d": 3.75,
+     "a": 3.41,
+     "over": 1.54,
+     "under": 2.38,
+     "ah_line": -0.5
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
     "tip": "2:1",
-    "ep": 0.887,
+    "ep": 0.878,
     "dist": [
-     0.5181,
-     0.2664,
-     0.1207,
-     0.0948
+     0.5211,
+     0.2689,
+     0.1157,
+     0.0943
     ],
     "alternatives": [
      {
       "tip": "1:0",
-      "ep": 0.851
+      "ep": 0.827
      },
      {
       "tip": "2:0",
-      "ep": 0.778
+      "ep": 0.769
      },
      {
       "tip": "3:2",
-      "ep": 0.769
+      "ep": 0.764
      }
     ],
-    "p_home": 0.4819,
-    "p_draw": 0.2454,
-    "p_away": 0.2727,
-    "p_exact": 0.0948,
-    "xg_home": 1.77,
-    "xg_away": 1.29,
+    "p_home": 0.4789,
+    "p_draw": 0.2481,
+    "p_away": 0.273,
+    "p_exact": 0.0943,
+    "xg_home": 1.81,
+    "xg_away": 1.33,
     "model_tip": "2:1",
     "text": "Mainz leicht vorn (48 %).",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    }
   },
   {
@@ -219,39 +259,47 @@
    "kickoff": "2026-12-19T17:30:00+00:00",
    "frozen": false,
    "forecast": {
-    "source": "Modell",
-    "odds": null,
-    "tip": "1:2",
-    "ep": 0.737,
+    "source": "Quoten",
+    "odds": {
+     "h": 1.97,
+     "d": 4.1,
+     "a": 3.13,
+     "over": 1.3,
+     "under": 3.35,
+     "ah_line": -0.5
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
+    "tip": "2:1",
+    "ep": 0.843,
     "dist": [
-     0.6192,
-     0.1929,
-     0.104,
-     0.0839
+     0.5231,
+     0.2831,
+     0.1078,
+     0.0859
     ],
     "alternatives": [
      {
-      "tip": "2:1",
-      "ep": 0.725
+      "tip": "3:2",
+      "ep": 0.769
      },
      {
-      "tip": "1:1",
-      "ep": 0.713
+      "tip": "1:0",
+      "ep": 0.754
      },
      {
-      "tip": "0:1",
-      "ep": 0.687
+      "tip": "3:1",
+      "ep": 0.742
      }
     ],
-    "p_home": 0.373,
-    "p_draw": 0.2462,
-    "p_away": 0.3808,
-    "p_exact": 0.0839,
-    "xg_home": 1.59,
-    "xg_away": 1.61,
+    "p_home": 0.4769,
+    "p_draw": 0.2263,
+    "p_away": 0.2968,
+    "p_exact": 0.0859,
+    "xg_home": 2.1,
+    "xg_away": 1.64,
     "model_tip": "1:2",
-    "text": "Offenes Spiel: 37 % / 25 % / 38 %.",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "text": "Leipzig leicht vorn (48 %). Viele Tore erwartet.",
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    }
   },
   {
@@ -261,39 +309,47 @@
    "kickoff": "2026-12-20T14:30:00+00:00",
    "frozen": false,
    "forecast": {
-    "source": "Modell",
-    "odds": null,
+    "source": "Quoten",
+    "odds": {
+     "h": 1.9,
+     "d": 3.81,
+     "a": 3.58,
+     "over": 1.51,
+     "under": 2.46,
+     "ah_line": -0.5
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
     "tip": "2:1",
-    "ep": 0.781,
+    "ep": 0.896,
     "dist": [
-     0.5869,
-     0.2186,
-     0.1076,
-     0.0868
+     0.5043,
+     0.285,
+     0.1156,
+     0.0951
     ],
     "alternatives": [
      {
       "tip": "1:0",
-      "ep": 0.725
+      "ep": 0.841
      },
      {
-      "tip": "1:1",
-      "ep": 0.697
+      "tip": "2:0",
+      "ep": 0.793
      },
      {
       "tip": "3:2",
-      "ep": 0.685
+      "ep": 0.785
      }
     ],
-    "p_home": 0.4131,
-    "p_draw": 0.2419,
-    "p_away": 0.345,
-    "p_exact": 0.0868,
-    "xg_home": 1.72,
-    "xg_away": 1.56,
+    "p_home": 0.4957,
+    "p_draw": 0.2443,
+    "p_away": 0.2601,
+    "p_exact": 0.0951,
+    "xg_home": 1.88,
+    "xg_away": 1.32,
     "model_tip": "2:1",
-    "text": "Offenes Spiel: 41 % / 24 % / 34 %.",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "text": "Freiburg leicht vorn (50 %).",
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    }
   },
   {
@@ -303,39 +359,47 @@
    "kickoff": "2026-12-20T16:30:00+00:00",
    "frozen": false,
    "forecast": {
-    "source": "Modell",
-    "odds": null,
+    "source": "Quoten",
+    "odds": {
+     "h": 3.79,
+     "d": 4.2,
+     "a": 1.77,
+     "over": 1.43,
+     "under": 2.69,
+     "ah_line": 0.75
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
     "tip": "1:2",
-    "ep": 0.811,
+    "ep": 0.942,
     "dist": [
-     0.5742,
-     0.2209,
-     0.1147,
-     0.0902
+     0.4646,
+     0.3194,
+     0.1208,
+     0.0952
     ],
     "alternatives": [
      {
       "tip": "0:1",
-      "ep": 0.778
+      "ep": 0.885
      },
      {
-      "tip": "1:1",
-      "ep": 0.743
+      "tip": "0:2",
+      "ep": 0.842
      },
      {
       "tip": "2:3",
-      "ep": 0.698
+      "ep": 0.837
      }
     ],
-    "p_home": 0.3204,
-    "p_draw": 0.2539,
-    "p_away": 0.4258,
-    "p_exact": 0.0902,
-    "xg_home": 1.38,
-    "xg_away": 1.62,
+    "p_home": 0.2436,
+    "p_draw": 0.221,
+    "p_away": 0.5354,
+    "p_exact": 0.0952,
+    "xg_home": 1.33,
+    "xg_away": 2.04,
     "model_tip": "1:2",
-    "text": "Offenes Spiel: 32 % / 25 % / 43 %.",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "text": "Hoffenheim leicht vorn (54 %).",
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    }
   },
   {
@@ -345,39 +409,47 @@
    "kickoff": "2026-12-20T18:30:00+00:00",
    "frozen": false,
    "forecast": {
-    "source": "Modell",
-    "odds": null,
-    "tip": "1:1",
-    "ep": 0.841,
+    "source": "Quoten",
+    "odds": {
+     "h": 2.12,
+     "d": 3.71,
+     "a": 3.06,
+     "over": 1.57,
+     "under": 2.3,
+     "ah_line": -0.25
+    },
+    "odds_fetched": "2026-12-18T16:23:44.474031+00:00",
+    "tip": "2:1",
+    "ep": 0.825,
     "dist": [
-     0.7151,
-     0.0,
-     0.1492,
-     0.1357
+     0.5615,
+     0.2342,
+     0.1131,
+     0.0912
     ],
     "alternatives": [
      {
       "tip": "1:0",
-      "ep": 0.761
+      "ep": 0.782
      },
      {
-      "tip": "0:0",
-      "ep": 0.749
+      "tip": "1:1",
+      "ep": 0.738
      },
      {
-      "tip": "0:1",
-      "ep": 0.733
+      "tip": "3:2",
+      "ep": 0.714
      }
     ],
-    "p_home": 0.3658,
-    "p_draw": 0.2849,
-    "p_away": 0.3493,
-    "p_exact": 0.1357,
-    "xg_home": 1.27,
-    "xg_away": 1.23,
+    "p_home": 0.4385,
+    "p_draw": 0.253,
+    "p_away": 0.3085,
+    "p_exact": 0.0912,
+    "xg_home": 1.69,
+    "xg_away": 1.39,
     "model_tip": "1:1",
-    "text": "Offenes Spiel: 37 % / 28 % / 35 %. Wenig Tore erwartet.",
-    "updated_at": "2026-12-18T11:22:52.998727+00:00"
+    "text": "Offenes Spiel: 44 % / 25 % / 31 %.",
+    "updated_at": "2026-12-18T16:23:44.474031+00:00"
    }
   }
  ],
