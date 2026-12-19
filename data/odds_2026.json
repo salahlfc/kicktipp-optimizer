@@ -380,7 +380,7 @@
   "ah_line": -0.5,
   "ah_home": 1.86,
   "ah_away": 1.86,
-  "fetched_at": "2026-12-19T17:56:46.898531+00:00",
+  "fetched_at": "2026-12-19T19:08:59.482720+00:00",
   "result": null
  },
  "union|hoffenheim": {
@@ -396,7 +396,7 @@
   "ah_line": 0.75,
   "ah_home": 1.8,
   "ah_away": 1.95,
-  "fetched_at": "2026-12-19T17:56:46.898531+00:00",
+  "fetched_at": "2026-12-19T19:08:59.482720+00:00",
   "result": null
  },
  "schalke|gladbach": {
@@ -412,7 +412,7 @@
   "ah_line": -0.25,
   "ah_home": 1.84,
   "ah_away": 1.9,
-  "fetched_at": "2026-12-19T17:56:46.898531+00:00",
+  "fetched_at": "2026-12-19T19:08:59.482720+00:00",
   "result": null
  }
 }
