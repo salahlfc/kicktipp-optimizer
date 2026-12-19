@@ -50,7 +50,13 @@
     "text": "Bayern klarer Favorit (72 %). Viele Tore erwartet.",
     "updated_at": "2026-12-18T16:23:44.474031+00:00"
    },
-   "frozen": true
+   "frozen": true,
+   "result": [
+    2,
+    0
+   ],
+   "points": 1,
+   "review": "Sieger richtig, Bayern gewann deutlicher als getippt."
   },
   {
    "home": "augsburg",
@@ -68,7 +74,7 @@
      "under": 3.09,
      "ah_line": -1.0
     },
-    "odds_fetched": "2026-12-18T20:51:24.553002+00:00",
+    "odds_fetched": "2026-12-19T00:53:14.525811+00:00",
     "tip": "2:1",
     "ep": 0.981,
     "dist": [
@@ -118,7 +124,7 @@
      "under": 2.48,
      "ah_line": -0.75
     },
-    "odds_fetched": "2026-12-18T20:51:24.553002+00:00",
+    "odds_fetched": "2026-12-19T00:53:14.525811+00:00",
     "tip": "2:1",
     "ep": 0.959,
     "dist": [
@@ -168,7 +174,7 @@
      "under": 4.07,
      "ah_line": -1.25
     },
-    "odds_fetched": "2026-12-18T20:51:24.553002+00:00",
+    "odds_fetched": "2026-12-19T00:53:14.525811+00:00",
     "tip": "2:1",
     "ep": 1.018,
     "dist": [
@@ -218,7 +224,7 @@
      "under": 2.38,
      "ah_line": -0.5
     },
-    "odds_fetched": "2026-12-18T20:51:24.553002+00:00",
+    "odds_fetched": "2026-12-19T00:53:14.525811+00:00",
     "tip": "2:1",
     "ep": 0.878,
     "dist": [
@@ -268,7 +274,7 @@
      "under": 3.35,
      "ah_line": -0.5
     },
-    "odds_fetched": "2026-12-18T20:51:24.553002+00:00",
+    "odds_fetched": "2026-12-19T00:53:14.525811+00:00",
     "tip": "2:1",
     "ep": 0.843,
     "dist": [
@@ -318,7 +324,7 @@
      "under": 2.46,
      "ah_line": -0.5
     },
-    "odds_fetched": "2026-12-18T20:51:24.553002+00:00",
+    "odds_fetched": "2026-12-19T00:53:14.525811+00:00",
     "tip": "2:1",
     "ep": 0.896,
     "dist": [
@@ -368,7 +374,7 @@
      "under": 2.69,
      "ah_line": 0.75
     },
-    "odds_fetched": "2026-12-18T20:51:24.553002+00:00",
+    "odds_fetched": "2026-12-19T00:53:14.525811+00:00",
     "tip": "1:2",
     "ep": 0.942,
     "dist": [
@@ -418,7 +424,7 @@
      "under": 2.3,
      "ah_line": -0.25
     },
-    "odds_fetched": "2026-12-18T20:51:24.553002+00:00",
+    "odds_fetched": "2026-12-19T00:53:14.525811+00:00",
     "tip": "2:1",
     "ep": 0.825,
     "dist": [
@@ -453,5 +459,15 @@
    }
   }
  ],
- "summary": null
+ "summary": {
+  "evaluated": 1,
+  "points": 1,
+  "expected": 1.09,
+  "sd": 1.08,
+  "z": -0.08,
+  "tendencies": 1,
+  "exact": 0,
+  "verdict": "Läuft noch",
+  "lesson": null
+ }
 }

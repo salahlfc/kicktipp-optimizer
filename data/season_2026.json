@@ -1760,17 +1760,14 @@
   "kickoff": "2026-12-18T19:30:00+00:00",
   "home": "bayern",
   "away": "bremen",
-  "finished": false,
-  "hg": null,
-  "ag": null,
+  "finished": true,
+  "hg": 2,
+  "ag": 0,
   "ht": [
    1,
    0
   ],
-  "live": [
-   1,
-   0
-  ]
+  "live": null
  },
  {
   "id": 83275,
