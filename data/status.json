@@ -1,7 +1,9 @@
 {
- "run_at": "2026-12-19T10:48:30.025642+00:00",
- "errors": [],
+ "run_at": "2026-12-19T15:30:57.839760+00:00",
+ "errors": [
+  "OpenLigaDB: 503 Server Error: Service Unavailable for url: https://api.openligadb.de/getmatchdata/bl1/2026"
+ ],
  "season": 2026,
- "schedule": "OpenLigaDB",
- "odds_for_open_games": 8
+ "schedule": "OpenFootball",
+ "odds_for_open_games": 0
 }

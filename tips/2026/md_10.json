@@ -11,7 +11,7 @@
     "source": "Chat",
     "tip": "3:0"
    },
-   "id": 83237,
+   "id": 82,
    "kickoff": "2026-11-20T19:30:00+00:00",
    "frozen": true,
    "result": [
@@ -27,7 +27,7 @@
     "source": "Chat",
     "tip": "2:1"
    },
-   "id": 83245,
+   "id": 85,
    "kickoff": "2026-11-21T14:30:00+00:00",
    "frozen": true,
    "result": [
@@ -43,7 +43,7 @@
     "source": "Chat",
     "tip": "2:1"
    },
-   "id": 83239,
+   "id": 87,
    "kickoff": "2026-11-21T14:30:00+00:00",
    "frozen": true,
    "result": [
@@ -59,7 +59,7 @@
     "source": "Chat",
     "tip": "1:2"
    },
-   "id": 83242,
+   "id": 86,
    "kickoff": "2026-11-21T14:30:00+00:00",
    "frozen": true,
    "result": [
@@ -75,7 +75,7 @@
     "source": "Chat",
     "tip": "2:1"
    },
-   "id": 83238,
+   "id": 83,
    "kickoff": "2026-11-21T14:30:00+00:00",
    "frozen": true,
    "result": [
@@ -91,7 +91,7 @@
     "source": "Chat",
     "tip": "1:2"
    },
-   "id": 83241,
+   "id": 84,
    "kickoff": "2026-11-21T14:30:00+00:00",
    "frozen": true,
    "result": [
@@ -103,7 +103,7 @@
   {
    "home": "schalke",
    "away": "stuttgart",
-   "id": 83244,
+   "id": 88,
    "kickoff": "2026-11-21T17:30:00+00:00",
    "frozen": false,
    "result": [
@@ -118,7 +118,7 @@
     "source": "Chat",
     "tip": "1:1"
    },
-   "id": 83240,
+   "id": 89,
    "kickoff": "2026-11-22T14:30:00+00:00",
    "frozen": true,
    "result": [
@@ -130,7 +130,7 @@
   {
    "home": "bremen",
    "away": "hsv",
-   "id": 83243,
+   "id": 90,
    "kickoff": "2026-11-22T16:30:00+00:00",
    "frozen": false,
    "result": [
