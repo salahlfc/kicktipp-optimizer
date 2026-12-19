@@ -364,7 +364,7 @@
   "ah_line": -0.5,
   "ah_home": 1.94,
   "ah_away": 1.8,
-  "fetched_at": "2026-12-19T10:48:30.025642+00:00",
+  "fetched_at": "2026-12-19T16:04:46.763550+00:00",
   "result": null
  },
  "freiburg|stuttgart": {
@@ -380,7 +380,7 @@
   "ah_line": -0.5,
   "ah_home": 1.86,
   "ah_away": 1.86,
-  "fetched_at": "2026-12-19T10:48:30.025642+00:00",
+  "fetched_at": "2026-12-19T16:04:46.763550+00:00",
   "result": null
  },
  "union|hoffenheim": {
@@ -396,7 +396,7 @@
   "ah_line": 0.75,
   "ah_home": 1.8,
   "ah_away": 1.95,
-  "fetched_at": "2026-12-19T10:48:30.025642+00:00",
+  "fetched_at": "2026-12-19T16:04:46.763550+00:00",
   "result": null
  },
  "schalke|gladbach": {
@@ -412,7 +412,7 @@
   "ah_line": -0.25,
   "ah_home": 1.84,
   "ah_away": 1.9,
-  "fetched_at": "2026-12-19T10:48:30.025642+00:00",
+  "fetched_at": "2026-12-19T16:04:46.763550+00:00",
   "result": null
  }
 }
