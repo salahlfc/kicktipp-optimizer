@@ -1835,17 +1835,14 @@
   "kickoff": "2026-12-19T17:30:00+00:00",
   "home": "leipzig",
   "away": "dortmund",
-  "finished": false,
-  "hg": null,
-  "ag": null,
+  "finished": true,
+  "hg": 2,
+  "ag": 0,
   "ht": [
    1,
    0
   ],
-  "live": [
-   1,
-   0
-  ]
+  "live": null
  },
  {
   "id": 83276,
