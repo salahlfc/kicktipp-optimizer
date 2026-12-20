@@ -148,15 +148,15 @@
    "first_kickoff": "2026-12-18T19:30:00+00:00",
    "last_kickoff": "2026-12-20T18:30:00+00:00",
    "tips": 9,
-   "finished": 6,
+   "finished": 7,
    "summary": {
-    "evaluated": 6,
-    "points": 5,
-    "expected": 5.76,
-    "sd": 2.84,
-    "z": -0.27,
-    "tendencies": 4,
-    "exact": 0,
+    "evaluated": 7,
+    "points": 9,
+    "expected": 6.66,
+    "sd": 3.09,
+    "z": 0.76,
+    "tendencies": 5,
+    "exact": 1,
     "verdict": "Läuft noch",
     "lesson": null
    }
