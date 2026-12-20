@@ -1865,17 +1865,14 @@
   "kickoff": "2026-12-20T16:30:00+00:00",
   "home": "union",
   "away": "hoffenheim",
-  "finished": false,
-  "hg": null,
-  "ag": null,
+  "finished": true,
+  "hg": 1,
+  "ag": 5,
   "ht": [
    0,
    3
   ],
-  "live": [
-   0,
-   4
-  ]
+  "live": null
  },
  {
   "id": 83280,
@@ -1886,8 +1883,14 @@
   "finished": false,
   "hg": null,
   "ag": null,
-  "ht": null,
-  "live": null
+  "ht": [
+   1,
+   0
+  ],
+  "live": [
+   1,
+   0
+  ]
  },
  {
   "id": 83282,
