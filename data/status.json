@@ -1,7 +1,9 @@
 {
- "run_at": "2026-12-20T19:22:53.974658+00:00",
- "errors": [],
+ "run_at": "2026-12-20T20:12:05.859498+00:00",
+ "errors": [
+  "OpenLigaDB: HTTPSConnectionPool(host='api.openligadb.de', port=443): Read timed out. (read timeout=30)"
+ ],
  "season": 2026,
- "schedule": "OpenLigaDB",
+ "schedule": "OpenFootball",
  "odds_for_open_games": 0
 }
