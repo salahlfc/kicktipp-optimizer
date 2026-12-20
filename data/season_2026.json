@@ -1853,8 +1853,14 @@
   "finished": false,
   "hg": null,
   "ag": null,
-  "ht": null,
-  "live": null
+  "ht": [
+   1,
+   0
+  ],
+  "live": [
+   1,
+   1
+  ]
  },
  {
   "id": 83279,
