@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-20T20:12:05.859498+00:00",
+ "run_at": "2026-12-20T20:18:02.286493+00:00",
  "errors": [
-  "OpenLigaDB: HTTPSConnectionPool(host='api.openligadb.de', port=443): Read timed out. (read timeout=30)"
+  "OpenLigaDB: 503 Server Error: Service Unavailable for url: https://api.openligadb.de/getmatchdata/bl1/2026"
  ],
  "season": 2026,
  "schedule": "OpenFootball",
