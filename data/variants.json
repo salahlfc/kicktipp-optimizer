@@ -1,0 +1,92 @@
+{
+ "jetzt (Avg, 1X2+OU+AH)": {
+  "n": 1647,
+  "ppg": 0.9435,
+  "diff": 0.0,
+  "se": 0.0,
+  "per_season": 0.0,
+  "logscore": -3.0667,
+  "ll_diff": 0.0,
+  "ll_se": 0.0
+ },
+ "Pinnacle statt Avg": {
+  "n": 1647,
+  "ppg": 0.9338,
+  "diff": -0.0097,
+  "se": 0.0108,
+  "per_season": -3.0,
+  "logscore": -3.0685,
+  "ll_diff": -0.0018,
+  "ll_se": 0.0012
+ },
+ "Mittel Avg+Pinnacle": {
+  "n": 1647,
+  "ppg": 0.949,
+  "diff": 0.0055,
+  "se": 0.0084,
+  "per_season": 1.7,
+  "logscore": -3.0673,
+  "ll_diff": -0.0006,
+  "ll_se": 0.0006
+ },
+ "ohne Handicap": {
+  "n": 1647,
+  "ppg": 0.9423,
+  "diff": -0.0012,
+  "se": 0.0088,
+  "per_season": -0.4,
+  "logscore": -3.0666,
+  "ll_diff": 0.0001,
+  "ll_se": 0.0005
+ },
+ "Markt 90 % + Modell 10 %": {
+  "n": 1647,
+  "ppg": 0.946,
+  "diff": 0.0024,
+  "se": 0.0085,
+  "per_season": 0.7,
+  "logscore": -3.0673,
+  "ll_diff": -0.0006,
+  "ll_se": 0.0006
+ },
+ "Markt 80 % + Modell 20 %": {
+  "n": 1647,
+  "ppg": 0.9362,
+  "diff": -0.0073,
+  "se": 0.0117,
+  "per_season": -2.2,
+  "logscore": -3.0685,
+  "ll_diff": -0.0018,
+  "ll_se": 0.0012
+ },
+ "Remis +8 %": {
+  "n": 1647,
+  "ppg": 0.9356,
+  "diff": -0.0079,
+  "se": 0.0196,
+  "per_season": -2.4,
+  "logscore": -3.0661,
+  "ll_diff": 0.0006,
+  "ll_se": 0.0008
+ },
+ "Remis -8 %": {
+  "n": 1647,
+  "ppg": 0.8913,
+  "diff": -0.0522,
+  "se": 0.0186,
+  "per_season": -16.0,
+  "logscore": -3.0685,
+  "ll_diff": -0.0018,
+  "ll_se": 0.0009
+ },
+ "Modell allein": {
+  "n": 1647,
+  "ppg": 0.8476,
+  "diff": -0.0959,
+  "se": 0.0248,
+  "per_season": -29.4,
+  "logscore": -3.099,
+  "ll_diff": -0.0323,
+  "ll_se": 0.006
+ }
+}

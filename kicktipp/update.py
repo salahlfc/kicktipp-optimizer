@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .model import TeamModel, market_matrix, best_tip, outcome_probs, expected_goals
+from .model import TeamModel, market_matrix, best_tip, outcome_probs, expected_goals, _DIFF
 from .review import pre_text, match_review, matchday_summary, season_lesson
 from .teams import name as team_name
 from .sources import (DATA, ROOT, BERLIN, season_of, history_games, fetch_openligadb, fetch_openfootball, fetch_odds)
@@ -74,6 +74,7 @@ def forecast(home, away, model, odds):
              p_exact=round(float(p[a, b]), 4), xg_home=round(xh, 2), xg_away=round(xa, 2),
              model_tip=best_tip(p_model)['tip'])
     f['text'] = pre_text(f, home, away)
+    f['_p'] = p
     return f
 
 
@@ -82,18 +83,84 @@ def _same(a, b):
     return a and b and all(a.get(k) == b.get(k) for k in keys)
 
 
-def notify(changes):
-    """Push a message via ntfy.sh (free, no account). The topic name is the only 'password'."""
+MIN_GAIN = 0.05   # notify a changed tip only if it is worth at least this many expected points more
+
+
+def ep_of(p, tip):
+    a, b = map(int, tip.split(':'))
+    return 4 * p[a, b] + 2 * (p[_DIFF == a - b].sum() - p[a, b]) + (p[np.sign(_DIFF) == np.sign(a - b)].sum() - p[_DIFF == a - b].sum())
+
+
+def notify(title, lines):
+    """Push via ntfy.sh (free, no account). The topic name is the only 'password'. Returns True if sent."""
     import requests
     topic = (ROOT / 'notify_topic.txt').read_text().strip() if (ROOT / 'notify_topic.txt').exists() else ''
-    if not topic or not changes:
-        return
-    body = '\n'.join(changes)
+    if not topic or not lines:
+        return False
     try:
-        requests.post(f'https://ntfy.sh/{topic}', data=body.encode('utf-8'), timeout=15,
-                      headers={'Title': 'KickTipp: Tipp geändert'.encode('utf-8'), 'Tags': 'soccer', 'Click': 'https://salahlfc-kicktipp.streamlit.app/'})
+        r = requests.post(f'https://ntfy.sh/{topic}', data='\n'.join(lines).encode('utf-8'), timeout=15,
+                          headers={'Title': title.encode('utf-8'), 'Tags': 'soccer',
+                                   'Click': 'https://salahlfc-kicktipp.streamlit.app/'})
+        return r.ok
     except Exception as exc:  # noqa: BLE001 - never fail a run because of a push
         print('notify failed:', exc)
+        return False
+
+
+def quiet(now):
+    """No pushes 23:00–07:59 Berlin; they are sent with the next run instead."""
+    h = now.tz_convert(BERLIN).hour
+    return h >= 23 or h < 8
+
+
+def push_news(docs, now, offline):
+    """At most two kinds of message, each only once:
+    1. 'Tipps stehen': all open games of a matchday have odds (or the first game is < 24 h away).
+    2. 'Tipp ändern': after that, a game's best tip differs from the last announced one by >= MIN_GAIN points.
+    The announced tip is stored per game (notified_tip), so nothing is sent twice."""
+    sent = []
+    if offline or quiet(now):
+        return sent
+    for doc in docs:
+        open_ = [r for r in doc['matches'] if r.get('forecast') and pd.Timestamp(r['kickoff']) > now]
+        if not open_ or doc.get('legacy'):
+            continue
+        md = doc['matchday']
+        if not doc.get('notified_ready'):
+            first = min(pd.Timestamp(r['kickoff']) for r in open_)
+            all_odds = all(r['forecast'].get('source') == 'Quoten' for r in open_)
+            if all_odds or first - now < pd.Timedelta(hours=24):
+                lines = [f"{team_name(r['home'])} – {team_name(r['away'])}  {r['forecast']['tip']}"
+                         + ('' if r['forecast'].get('source') == 'Quoten' else ' (vorläufig)') for r in open_]
+                if notify(f'{md}. Spieltag: Tipps stehen', lines):
+                    doc['notified_ready'] = now.isoformat()
+                    for r in open_:
+                        r['notified_tip'] = r['forecast']['tip']
+                    doc['_dirty'] = True
+                    sent.append(f'ready {md}')
+            continue
+        lines, hit = [], []
+        for r in open_:
+            f, old = r['forecast'], r.get('notified_tip')
+            p = f.get('_p')
+            if old is None:
+                r['notified_tip'] = f['tip']; doc['_dirty'] = True
+                continue
+            if f['tip'] == old or p is None or f.get('source') != 'Quoten':
+                continue
+            gain = f['ep'] - ep_of(p, old)
+            if gain >= MIN_GAIN:
+                k = pd.Timestamp(r['kickoff']).tz_convert(BERLIN)
+                lines.append(f"{team_name(r['home'])} – {team_name(r['away'])}: {old} → {f['tip']} "
+                             f"(+{gain:.2f} P., Anpfiff {k:%a %H:%M})".replace('Sat', 'Sa').replace('Sun', 'So')
+                             .replace('Fri', 'Fr').replace('Tue', 'Di').replace('Wed', 'Mi').replace('Mon', 'Mo').replace('Thu', 'Do'))
+                hit.append(r)
+        if lines and notify(f'{md}. Spieltag: Tipp ändern', lines):
+            for r in hit:
+                r['notified_tip'] = r['forecast']['tip']
+            doc['_dirty'] = True
+            sent += lines
+    return sent
 
 
 def run(now=None, offline=False):
@@ -131,7 +198,7 @@ def run(now=None, offline=False):
     for m in matches:
         by_md.setdefault(m['md'], []).append(m)
     index = []
-    changes = []
+    docs = []
     for md in sorted(by_md):
         path = folder / f'md_{md:02d}.json'
         doc = _read(path, {'season': season, 'matchday': md, 'matches': []})
@@ -143,10 +210,6 @@ def run(now=None, offline=False):
             rec.update(id=m['id'], kickoff=m['kickoff'])
             if now < kick <= now + HORIZON and not doc.get('legacy'):
                 f = forecast(m['home'], m['away'], model, odds.get(f"{m['home']}|{m['away']}"))
-                old = rec.get('forecast')
-                if old and old.get('tip') and old['tip'] != f['tip']:
-                    why_ = ' (jetzt mit Quoten)' if old.get('source') != 'Quoten' and f['source'] == 'Quoten' else ''
-                    changes.append(f"{team_name(m['home'])} – {team_name(m['away'])}: {old['tip']} → {f['tip']}{why_}")
                 if _same(rec.get('forecast'), f):
                     f['updated_at'] = rec['forecast'].get('updated_at', now.isoformat())
                 else:
@@ -165,7 +228,7 @@ def run(now=None, offline=False):
         if not doc.get('legacy'):
             doc['summary'] = matchday_summary(out)
         if any(r.get('forecast') for r in out) or path.exists():
-            _write(path, doc)
+            docs.append((path, doc))
         index.append({'md': md, 'first_kickoff': min(x['kickoff'] for x in by_md[md]),
                       'last_kickoff': max(x['kickoff'] for x in by_md[md]),
                       'tips': sum(1 for r in out if r.get('forecast')),
@@ -174,10 +237,14 @@ def run(now=None, offline=False):
     complete = [i['summary'] for i in index if i['summary'] and i['summary'].get('expected') is not None
                 and i['summary']['verdict'] != 'Läuft noch']
     _write(folder / 'index.json', {'season': season, 'matchdays': index, 'season_lesson': season_lesson(complete)})
+    status['pushed'] = push_news([d for _, d in docs], now, offline)
+    for path, doc in docs:
+        doc.pop('_dirty', None)
+        for r in doc['matches']:
+            if r.get('forecast'):
+                r['forecast'].pop('_p', None)
+        _write(path, doc)
     _write(DATA / 'status.json', status)
-    if not offline:
-        notify(changes)
-    status['tip_changes'] = changes
     return status
 
 
@@ -188,7 +255,7 @@ if __name__ == '__main__':
     ap.add_argument('--test-push', action='store_true')
     a = ap.parse_args()
     if a.test_push:
-        notify(['Test: So sieht eine Benachrichtigung aus.'])
+        notify('KickTipp: Test', ['So sieht eine Benachrichtigung aus.'])
         sys.exit(0)
     st = run(a.now, a.offline)
     print(json.dumps(st, ensure_ascii=False, indent=1))
