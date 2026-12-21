@@ -1,7 +1,8 @@
 {
- "run_at": "2026-12-21T15:34:48.317337+00:00",
+ "run_at": "2026-12-21T15:40:22.436408+00:00",
  "errors": [],
  "season": 2026,
  "schedule": "OpenLigaDB",
- "odds_for_open_games": 0
+ "odds_for_open_games": 0,
+ "pushed": []
 }
