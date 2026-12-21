@@ -252,7 +252,7 @@ def card(m, now, live):
     elif review:
         bar = f'<div class="kt-note" style="margin-top:.4rem"><span>{html.escape(review)}</span></div>'
     src = f.get('source')
-    src = f' · {src}' if src and src != 'Quoten' else ''
+    src = ' · <b>vorläufig</b>, noch keine Quoten' if src and src != 'Quoten' and phase == 'open' else (f' · {src}' if src and src != 'Quoten' else '')
     return (f'<div class="kt-card"><div class="kt-top"><span>{when(kick(m))}{src}</span><span>{top_right}</span></div>'
             f'<div class="kt-row"><div class="kt-teams">{team_line(m["home"])}{team_line(m["away"])}</div>'
             f'<div class="kt-tip"><b>{html.escape(tip)}</b><span>Tipp</span></div>{right}</div>{bar}'
