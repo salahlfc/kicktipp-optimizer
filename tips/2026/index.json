@@ -109,8 +109,8 @@
   },
   {
    "md": 12,
-   "first_kickoff": "2026-12-05T14:30:00+00:00",
-   "last_kickoff": "2026-12-05T14:30:00+00:00",
+   "first_kickoff": "2026-12-04T19:30:00+00:00",
+   "last_kickoff": "2026-12-06T16:30:00+00:00",
    "tips": 9,
    "finished": 9,
    "summary": {
@@ -127,8 +127,8 @@
   },
   {
    "md": 13,
-   "first_kickoff": "2026-12-12T14:30:00+00:00",
-   "last_kickoff": "2026-12-12T14:30:00+00:00",
+   "first_kickoff": "2026-12-11T19:30:00+00:00",
+   "last_kickoff": "2026-12-13T18:30:00+00:00",
    "tips": 9,
    "finished": 9,
    "summary": {
@@ -145,82 +145,82 @@
   },
   {
    "md": 14,
-   "first_kickoff": "2026-12-19T14:30:00+00:00",
-   "last_kickoff": "2026-12-19T14:30:00+00:00",
+   "first_kickoff": "2026-12-18T19:30:00+00:00",
+   "last_kickoff": "2026-12-20T18:30:00+00:00",
    "tips": 9,
-   "finished": 8,
+   "finished": 9,
    "summary": {
-    "evaluated": 8,
-    "points": 10,
-    "expected": 7.6,
-    "sd": 3.31,
-    "z": 0.72,
-    "tendencies": 6,
-    "exact": 1,
-    "verdict": "Läuft noch",
-    "lesson": null
+    "evaluated": 9,
+    "points": 14,
+    "expected": 8.43,
+    "sd": 3.53,
+    "z": 1.58,
+    "tendencies": 7,
+    "exact": 2,
+    "verdict": "Über Erwartung",
+    "lesson": "Auffällig: 2 Volltreffer. Gelernt: nichts überdrehen. Ein guter Spieltag ist zum Teil Glück, das Verfahren bleibt."
    }
   },
   {
    "md": 15,
-   "first_kickoff": "2027-01-09T14:30:00+00:00",
-   "last_kickoff": "2027-01-09T14:30:00+00:00",
+   "first_kickoff": "2027-01-08T19:30:00+00:00",
+   "last_kickoff": "2027-01-10T16:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
   },
   {
    "md": 16,
-   "first_kickoff": "2027-01-13T14:30:00+00:00",
-   "last_kickoff": "2027-01-13T14:30:00+00:00",
+   "first_kickoff": "2027-01-12T17:30:00+00:00",
+   "last_kickoff": "2027-01-14T19:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
   },
   {
    "md": 17,
-   "first_kickoff": "2027-01-16T14:30:00+00:00",
-   "last_kickoff": "2027-01-16T14:30:00+00:00",
+   "first_kickoff": "2027-01-15T19:30:00+00:00",
+   "last_kickoff": "2027-01-17T16:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
   },
   {
    "md": 18,
-   "first_kickoff": "2027-01-23T14:30:00+00:00",
-   "last_kickoff": "2027-01-23T14:30:00+00:00",
+   "first_kickoff": "2027-01-22T19:30:00+00:00",
+   "last_kickoff": "2027-01-24T18:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
   },
   {
    "md": 19,
-   "first_kickoff": "2027-01-30T14:30:00+00:00",
-   "last_kickoff": "2027-01-30T14:30:00+00:00",
+   "first_kickoff": "2027-01-29T19:30:00+00:00",
+   "last_kickoff": "2027-01-31T18:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
   },
   {
    "md": 20,
-   "first_kickoff": "2027-02-06T14:30:00+00:00",
-   "last_kickoff": "2027-02-06T14:30:00+00:00",
+   "first_kickoff": "2027-02-05T19:30:00+00:00",
+   "last_kickoff": "2027-02-07T16:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
   },
   {
    "md": 21,
-   "first_kickoff": "2027-02-13T14:30:00+00:00",
-   "last_kickoff": "2027-02-13T14:30:00+00:00",
+   "first_kickoff": "2027-02-12T19:30:00+00:00",
+   "last_kickoff": "2027-02-14T16:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
   },
   {
    "md": 22,
-   "first_kickoff": "2027-02-20T14:30:00+00:00",
-   "last_kickoff": "2027-02-20T14:30:00+00:00",
+   "first_kickoff": "2027-02-19T19:30:00+00:00",
+   "last_kickoff": "2027-02-21T18:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
@@ -235,8 +235,8 @@
   },
   {
    "md": 24,
-   "first_kickoff": "2027-03-03T14:30:00+00:00",
-   "last_kickoff": "2027-03-03T14:30:00+00:00",
+   "first_kickoff": "2027-03-02T19:30:00+00:00",
+   "last_kickoff": "2027-03-02T19:30:00+00:00",
    "tips": 0,
    "finished": 0,
    "summary": null
@@ -322,5 +322,5 @@
    "summary": null
   }
  ],
- "season_lesson": "36 statt 26 erwarteter Punkte: besser als erwartet."
+ "season_lesson": "50 statt 34 erwarteter Punkte: besser als erwartet."
 }
