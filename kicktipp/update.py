@@ -91,7 +91,7 @@ def notify(changes):
     body = '\n'.join(changes)
     try:
         requests.post(f'https://ntfy.sh/{topic}', data=body.encode('utf-8'), timeout=15,
-                      headers={'Title': 'KickTipp: Tipp geändert'.encode('utf-8'), 'Tags': 'soccer'})
+                      headers={'Title': 'KickTipp: Tipp geändert'.encode('utf-8'), 'Tags': 'soccer', 'Click': 'https://salahlfc-kicktipp.streamlit.app/'})
     except Exception as exc:  # noqa: BLE001 - never fail a run because of a push
         print('notify failed:', exc)
 
