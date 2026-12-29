@@ -1,0 +1,105 @@
+{
+ "season": 2026,
+ "matchday": 15,
+ "matches": [
+  {
+   "home": "dortmund",
+   "away": "mainz",
+   "id": 83282,
+   "kickoff": "2027-01-08T19:30:00+00:00",
+   "forecast": {
+    "source": "Modell",
+    "odds": null,
+    "tip": "2:1",
+    "ep": 1.058,
+    "dist": [
+     0.3695,
+     0.401,
+     0.1304,
+     0.0992
+    ],
+    "alternatives": [
+     {
+      "tip": "1:0",
+      "ep": 1.039
+     },
+     {
+      "tip": "2:0",
+      "ep": 1.025
+     },
+     {
+      "tip": "3:1",
+      "ep": 0.964
+     }
+    ],
+    "p_home": 0.6305,
+    "p_draw": 0.211,
+    "p_away": 0.1585,
+    "p_exact": 0.0992,
+    "xg_home": 2.13,
+    "xg_away": 0.98,
+    "model_tip": "2:1",
+    "text": "Dortmund klarer Favorit (63 %).",
+    "updated_at": "2026-12-29T21:55:55.077314+00:00"
+   },
+   "frozen": false
+  },
+  {
+   "home": "frankfurt",
+   "away": "schalke",
+   "id": 83285,
+   "kickoff": "2027-01-09T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "hoffenheim",
+   "away": "elversberg",
+   "id": 83284,
+   "kickoff": "2027-01-09T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "koln",
+   "away": "freiburg",
+   "id": 83288,
+   "kickoff": "2027-01-09T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "paderborn",
+   "away": "leipzig",
+   "id": 83290,
+   "kickoff": "2027-01-09T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "stuttgart",
+   "away": "augsburg",
+   "id": 83283,
+   "kickoff": "2027-01-09T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "gladbach",
+   "away": "bayern",
+   "id": 83286,
+   "kickoff": "2027-01-09T17:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "bremen",
+   "away": "union",
+   "id": 83289,
+   "kickoff": "2027-01-10T14:30:00+00:00",
+   "frozen": false
+  },
+  {
+   "home": "hsv",
+   "away": "leverkusen",
+   "id": 83287,
+   "kickoff": "2027-01-10T16:30:00+00:00",
+   "frozen": false
+  }
+ ],
+ "summary": null
+}
